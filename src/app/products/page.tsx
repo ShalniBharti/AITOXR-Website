@@ -67,7 +67,6 @@ const Products: React.FC = () => {
 
       <ProductCard {...productCardProps1} />
       <ProductCard {...productCardProps2} />
-      <ProductCard {...productCardProps1} />
       <Banner />
 
       <Contact />

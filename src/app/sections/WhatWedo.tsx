@@ -152,7 +152,7 @@ const ServiceCard = () => {
               className={`flex justify-between items-center px-4 py-3 cursor-pointer text-lg ${
                 selectedService === service.id
                   ? 'bg-gradient-to-r from-gr-start to-gr-end text-white'
-                  : 'bg-gray-100'
+                  : 'bg-gray-100 text-[#1E1E1E]'
               } ${
                 index === 0 ? 'rounded-t-lg' : '' // Add top rounded corners to the first item
               } ${

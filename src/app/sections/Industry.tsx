@@ -78,7 +78,7 @@ const Industry = forwardRef<HTMLElement, object>((_, ref) => {
       </h2>
 
       {/* Grid Section */}
-      <div className="mx-auto w-[82%]">
+      <div className="mx-auto w-[82%] text-[#1E1E1E]">
         <Grid variant={'secondary'} items={items} onClick={handleItemClick} defaultOpacity={1}/>
       </div>
     </section>

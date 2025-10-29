@@ -51,11 +51,10 @@ const Dropdown: React.FC<DropdownProps> = ({
 
   return (
     <div
-    ref={dropdownRef}
-    className={`absolute w-[90%] left-[5%] h-auto py-8 rounded-b-[1.25rem] border border-white/50 bg-black/60 backdrop-blur-[20px] z-50 flex transition-all duration-[3s] ease-in-out ${
-       isOpen ? 'animate-slideDown' : 'animate-slideUp'
-    }`}
-    style={{ top: isOpen ? "4.5rem" : "-100%", borderRadius: '0rem 0rem 1.25rem 1.25rem', position:'fixed'}}
+      ref={dropdownRef}
+      className={`absolute w-[90%] left-[5%] h-auto py-8 rounded-b-[1.25rem] border border-white/50 bg-black/60 backdrop-blur-[20px] z-50 flex transition-all duration-[3s] ease-in-out ${isOpen ? 'animate-slideDown' : 'animate-slideUp'
+        }`}
+      style={{ top: isOpen ? "4.5rem" : "-100%", borderRadius: '0rem 0rem 1.25rem 1.25rem', position: 'fixed' }}
     >
       <div className="w-[35%] flex-col items-center justify-center">
         <div className="text-center mb-6 flex flex-col items-center">
@@ -74,21 +73,21 @@ const Dropdown: React.FC<DropdownProps> = ({
           </p>
         </div>
         <div className='flex flex-col items-center gap-5'>
-        <SubItemList
-        onClick={() => handleClick('/staff-augmentation')}
-        heading="Staff Augmentation"
-        description="Our software developers in your team."
-      />
-        <SubItemList
-        onClick={() => handleClick('/dedicated-teams')}
-        heading="Dedicated Teams"
-        description="Our software developers in your team."
-      />
-      <SubItemList
-        onClick={() => handleClick('/software-outsourcing')}
-        heading="Software Outsourcing"
-        description="Our software developers in your team."
-      />
+          <SubItemList
+            onClick={() => handleClick('/staff-augmentation')}
+            heading="Staff Augmentation"
+            description="Our software developers in your team."
+          />
+          <SubItemList
+            onClick={() => handleClick('/dedicated-teams')}
+            heading="Dedicated Teams"
+            description="Our software developers in your team."
+          />
+          <SubItemList
+            onClick={() => handleClick('/software-outsourcing')}
+            heading="Software Outsourcing"
+            description="Our software developers in your team."
+          />
         </div>
       </div>
 
@@ -112,46 +111,51 @@ const Dropdown: React.FC<DropdownProps> = ({
         <div className='flex gap-6'>
           <div className='flex flex-col items-center gap-5'>
             <SubItemList
-            onClick={() => handleClick('/ai-ml')}
-            heading="AI/ML Development"
-            description="Our software developers in your team."
+              onClick={() => handleClick('/ai-ml')}
+              heading="AI/ML Development"
+              description="Our software developers in your team."
             />
             <SubItemList
-            onClick={() => handleClick('/ai-vr')}
-            heading="AR/VR"
-            description="Our software developers in your team."
+              onClick={() => handleClick('/ai-vr')}
+              heading="AR/VR"
+              description="Our software developers in your team."
             />
             <SubItemList
-            onClick={() => handleClick('/data-science')}
-            heading="Data Science"
-            description="Our software developers in your team."
+              onClick={() => handleClick('/data-science')}
+              heading="Data Science"
+              description="Our software developers in your team."
             />
             <SubItemList
-            onClick={() => handleClick('/web-development')}
-            heading="Web Development"
-            description="Our software developers in your team."
+              onClick={() => handleClick('/web-development')}
+              heading="Web Development"
+              description="Our software developers in your team."
             />
             <SubItemList
-            onClick={() => handleClick('/generative-ai')}
-            heading="Generative AI/LLM Development"
-            description="Our software developers in your team."
+              onClick={() => handleClick('/generative-ai')}
+              heading="Generative AI/LLM Development"
+              description="Our software developers in your team."
             />
           </div>
           <div className='flex flex-col items-center gap-5'>
             <SubItemList
-            onClick={() => handleClick('/app-development')}
-            heading="App Development"
-            description="Our software developers in your team."
+              onClick={() => handleClick('/e-commerce-development')}
+              heading="E-commerce Development"
+              description="Our software developers in your team."
             />
             <SubItemList
-            // onClick={handleClick}
-            heading="Digital Marketing"
-            description="Our software developers in your team."
+              onClick={() => handleClick('/app-development')}
+              heading="App Development"
+              description="Our software developers in your team."
             />
             <SubItemList
-            // onClick={handleClick}
-            heading="SAAS Products"
-            description="Our software developers in your team."
+              onClick={() => handleClick('/digital-marketing')}
+              heading="Digital Marketing"
+              description="Our software developers in your team."
+            />
+            <SubItemList
+              onClick={() => handleClick('/saas-products')}
+              heading="SAAS Products"
+              description="Our software developers in your team."
             />
           </div>
         </div>

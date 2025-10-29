@@ -85,7 +85,7 @@ import { FaChevronDown } from 'react-icons/fa6';
           title: 'Engagement Models',
           children: [
             { title: 'Staff Augmentation', route: '/staff-augmentation' },
-            { title: 'Dedicated Team', route: '/dedicated-team' },
+            { title: 'Dedicated Team', route: '/dedicated-teams' },
             { title: 'Software Outsourcing', route: '/software-outsourcing' },
           ],
         },
@@ -98,7 +98,7 @@ import { FaChevronDown } from 'react-icons/fa6';
             { title: 'Generative AI & LLM', route: '/generative-ai' },
             { title: 'Web Development', route: '/web-development' },
             { title: 'App Development', route: '/app-development' },
-            { title: 'E-commerce Development', route: '/ecommerce-development' },
+            { title: 'E-commerce Development', route: '/e-commerce-development' },
             { title: 'Digital Marketing', route: '/digital-marketing' },
             { title: 'SAAS Products', route: '/saas-products' },
           ],
@@ -200,8 +200,7 @@ import { FaChevronDown } from 'react-icons/fa6';
             Insights
           </a>
           <a
-            href="#career"
-            onClick={() => setActiveLink('career')}
+            onClick={() => handleClick('/career', 'career')}
             className={`cursor-pointer ${
               activeLink === 'career' ? 'text-[#E45D25]' : 'hover:text-[#E45D25]'
             }`}

@@ -128,6 +128,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
   heroSectionTextLine3,
   paragraphText2,
   buttonLabel,
+  logoTitle,
   onButtonClick,
 }) => {
   const router = useRouter();
@@ -138,27 +139,27 @@ const HeroSection: React.FC<HeroSectionProps> = ({
 
   const [gradientStyle, setGradientStyle] = useState({});
 
-    useEffect(() => {
-        const updateGradient = () => {
-            if (window.innerWidth >= 1024) {
-                setGradientStyle({
-                    background: 'linear-gradient(90deg, #000000 0%, rgba(0, 0, 0, 0.7) 51.3%, rgba(0, 0, 0, 0) 100%)',
-                });
-            } else {
-                setGradientStyle({
-                    background: 'transparent',
-                });
-            }
-        };
+  useEffect(() => {
+    const updateGradient = () => {
+      if (window.innerWidth >= 1024) {
+        setGradientStyle({
+          background: 'linear-gradient(90deg, #000000 0%, rgba(0, 0, 0, 0.7) 51.3%, rgba(0, 0, 0, 0) 100%)',
+        });
+      } else {
+        setGradientStyle({
+          background: 'transparent',
+        });
+      }
+    };
 
-        updateGradient(); // Set gradient on initial render
-        window.addEventListener('resize', updateGradient); // Update gradient on resize
+    updateGradient(); // Set gradient on initial render
+    window.addEventListener('resize', updateGradient); // Update gradient on resize
 
-        return () => {
-            window.removeEventListener('resize', updateGradient); // Cleanup event listener on component unmount
-        };
-    }, []);
-  
+    return () => {
+      window.removeEventListener('resize', updateGradient); // Cleanup event listener on component unmount
+    };
+  }, []);
+
 
   return (
     <section
@@ -176,7 +177,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
             sizes="100vw"
           />
           <div className="absolute inset-0 clip-ellipse"
-          style={gradientStyle}
+            style={gradientStyle}
           ></div>
         </div>
       </div>
@@ -254,9 +255,8 @@ const HeroSection: React.FC<HeroSectionProps> = ({
 
       {/* Bottom Section */}
       <div className="lg:absolute mt-4 lg:mt-0 relative py-2 lg:py-2  lg:bottom-0 left-0 w-full h-[85px] sm:h-[85px] md:h-[95px] bg-black bg-opacity-50 flex flex-col items-center justify-center lg:h-[22%] lg:flex lg:flex-col lg:justify-center lg:items-center">
-        <h3 className="text-white text-center text-sm sm:text-base md:text-lg lg:text-xl">
-          {/* {logoTitle} */}
-          Our Brand Work for
+        <h3 className="text-white pb-4 text-center text-sm sm:text-base md:text-lg lg:text-xl">
+          {logoTitle || "Our Brand work"}
         </h3>
         <Slider />
       </div>
