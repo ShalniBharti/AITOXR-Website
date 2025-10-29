@@ -1,5 +1,5 @@
-import React from 'react';
-import Image from 'next/image'; // Import next/image to handle SVGs efficiently
+import React from "react";
+import Image from "next/image"; // Import next/image to handle SVGs efficiently
 
 type TestimonialCardProps = {
   personName: string;
@@ -28,7 +28,7 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
           width={20}
           height={20}
           className="text-yellow-500"
-        />
+        />,
       );
     }
     return stars;
@@ -40,8 +40,12 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
         {/* Left Section */}
         <div className="flex-1 pr-8">
           <div>
-            <h3 className="text-[#000] text-left text-[1.875rem] font-bold">{personName}</h3>
-            <p className="text-[#000] text-left text-[1.25rem] font-normal">{designation}</p>
+            <h3 className="text-[#000] text-left text-[1.875rem] font-bold">
+              {personName}
+            </h3>
+            <p className="text-[#000] text-left text-[1.25rem] font-normal">
+              {designation}
+            </p>
             <div className="flex items-center mt-2">
               {/* Use custom location SVG */}
               <Image
@@ -51,16 +55,21 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
                 height={18}
                 className="mr-2"
               />
-              <p className="text-[#000] text-left text-[1.25rem] font-normal">{location}</p>
+              <p className="text-[#000] text-left text-[1.25rem] font-normal">
+                {location}
+              </p>
             </div>
           </div>
 
           {/* Rating Section */}
           <div className="flex-col mt-6">
             <div className="flex-col justify-between items-center">
-              <div className="text-[#000] font-bold text-[1.25rem]">Rating: ({rating}/5.0)</div>
+              <div className="text-[#000] font-bold text-[1.25rem]">
+                Rating: ({rating}/5.0)
+              </div>
             </div>
-            <div className="flex mt-2">{renderStars()}</div> {/* Stars positioned below rating */}
+            <div className="flex mt-2">{renderStars()}</div>{" "}
+            {/* Stars positioned below rating */}
           </div>
         </div>
 

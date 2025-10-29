@@ -63,11 +63,10 @@
 
 // export default WhyChooseUs;
 
+"use client";
 
-'use client';
-
-import React, { useEffect, useState } from 'react';
-import Image from 'next/image';
+import React, { useEffect, useState } from "react";
+import Image from "next/image";
 
 type WhyChooseUsItem = {
   imageSrc: string;
@@ -95,10 +94,10 @@ const Why: React.FC<WhyChooseUsProps> = ({ items }) => {
   // Effect to update size on screen resize
   useEffect(() => {
     updateImageSize(); // Set size on initial load
-    window.addEventListener('resize', updateImageSize); // Update size on resize
+    window.addEventListener("resize", updateImageSize); // Update size on resize
 
     // Cleanup listener on unmount
-    return () => window.removeEventListener('resize', updateImageSize);
+    return () => window.removeEventListener("resize", updateImageSize);
   }, []);
 
   return (
@@ -127,6 +126,6 @@ const Why: React.FC<WhyChooseUsProps> = ({ items }) => {
   );
 };
 
-Why.displayName = 'Why';
+Why.displayName = "Why";
 
 export default Why;

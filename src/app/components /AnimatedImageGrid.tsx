@@ -129,7 +129,6 @@
 //   );
 // }
 
-
 "use client";
 
 import React, { useEffect } from "react";
@@ -209,8 +208,9 @@ export default function AnimatedImageGrid({
                     key={imageIndex}
                     className="w-[12rem] h-[6rem] bg-white rounded-lg overflow-hidden flex items-center justify-center p-3 mx-auto"
                     style={{
-                      backgroundColor: backgroundColors[imageIndex % backgroundColors.length],
-                      height: '6rem', // Fixed height
+                      backgroundColor:
+                        backgroundColors[imageIndex % backgroundColors.length],
+                      height: "6rem", // Fixed height
                     }}
                   >
                     <Image
@@ -234,7 +234,8 @@ export default function AnimatedImageGrid({
                     key={`duplicate-${imageIndex}`}
                     className="w-[7rem] sm:w-[8rem] md:w-[9rem] lg:w-[12rem] h-[3.2rem] lg:h-[6rem] bg-white overflow-hidden flex items-center justify-center"
                     style={{
-                      backgroundColor: backgroundColors[imageIndex % backgroundColors.length],
+                      backgroundColor:
+                        backgroundColors[imageIndex % backgroundColors.length],
                       // height: '78rem !important', // Fixed height
                       // minHeight: "112px"
                     }}
@@ -273,7 +274,8 @@ export default function AnimatedImageGrid({
               }}
               style={{
                 // Stagger the start position based on the column index
-                transform: columnIndex % 2 === 0 ? "translateY(0)" : "translateY(0)",
+                transform:
+                  columnIndex % 2 === 0 ? "translateY(0)" : "translateY(0)",
               }}
             >
               {column.map((image, imageIndex) => (
@@ -281,7 +283,8 @@ export default function AnimatedImageGrid({
                   key={imageIndex}
                   className="w-[7rem] sm:w-[8rem] md:w-[9rem] lg:w-[12rem] h-[3.2rem] lg:h-[6rem] bg-white rounded-lg overflow-hidden flex items-center justify-center p-3 mx-auto"
                   style={{
-                    backgroundColor: backgroundColors[imageIndex % backgroundColors.length],
+                    backgroundColor:
+                      backgroundColors[imageIndex % backgroundColors.length],
                     // minHeight: '4rem', // Fixed height
                   }}
                 >
@@ -306,7 +309,8 @@ export default function AnimatedImageGrid({
                   key={`duplicate-${imageIndex}`}
                   className="w-[7rem] sm:w-[8rem] md:w-[9rem] lg:w-[12rem] h-[3.2rem] lg:h-[6rem] bg-white rounded-lg overflow-hidden flex items-center justify-center p-3 mx-auto"
                   style={{
-                    backgroundColor: backgroundColors[imageIndex % backgroundColors.length],
+                    backgroundColor:
+                      backgroundColors[imageIndex % backgroundColors.length],
                     // height: '78rem !important',
                     // minWidth: '112px',
                   }}

@@ -17,7 +17,7 @@
 body {
   color: var(--foreground);
   background: #fff;
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 
 @layer utilities {
@@ -34,13 +34,21 @@ body {
   }
   @media (max-width: 1024px) {
     .gradient-t-b {
-      background-image: linear-gradient(to bottom, rgba(0, 0, 0, 1), transparent);
+      background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 1),
+        transparent
+      );
     }
   }
 
   @media (min-width: 1024px) {
     .gradient-l-r {
-      background-image: linear-gradient(to right, rgba(0, 0, 0, 0.7), transparent);
+      background-image: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.7),
+        transparent
+      );
     }
   }
 }
@@ -54,4 +62,3 @@ body {
   background-position: 100% 50%; /* Move the background from left to right */
   transition: background-position 0.5s ease-in-out; /* Smooth transition */
 }
-

@@ -12,7 +12,7 @@
 
 //         {/* Description */}
 //         <p className="text-center text-[#1E1E1E] mt-4 mx-auto font-normal text-[14px] sm:text-base md:text-lg lg:text-lg" style={{ width: '82%', lineHeight: '2.125rem' }}>
-//         At AItoXR, we are proud to be recognized for our commitment to excellence and innovation in IT services. Over the years, we have received multiple industry awards for our groundbreaking solutions in AI, machine learning, and IT outsourcing. Our dedication to delivering high-impact results has earned us accolades from leading organizations, solidifying our reputation as a trusted partner for businesses of all sizes. 
+//         At AItoXR, we are proud to be recognized for our commitment to excellence and innovation in IT services. Over the years, we have received multiple industry awards for our groundbreaking solutions in AI, machine learning, and IT outsourcing. Our dedication to delivering high-impact results has earned us accolades from leading organizations, solidifying our reputation as a trusted partner for businesses of all sizes.
 //         </p>
 
 //         {/* Awards/Icons Row */}
@@ -70,19 +70,18 @@
 
 // export default Awards;
 
-
-import React from 'react';
-import Image from 'next/image'; // Assuming you are using Next.js for image optimization
+import React from "react";
+import Image from "next/image"; // Assuming you are using Next.js for image optimization
 
 const Awards: React.FC = () => {
   const awards = [
-    '/1.png',
-    '/2.png',
-    '/3.png',
-    '/4.png',
-    '/5.png',
-    '/6.png',
-    '/7.png',
+    "/1.png",
+    "/2.png",
+    "/3.png",
+    "/4.png",
+    "/5.png",
+    "/6.png",
+    "/7.png",
   ];
 
   return (
@@ -94,22 +93,39 @@ const Awards: React.FC = () => {
         </h2>
 
         {/* Description */}
-        <p className="text-center text-[#1E1E1E] mt-1 mx-auto font-normal text-[14px] sm:text-base md:text-lg lg:text-lg" style={{ width: '82%' }}>
-          At AItoXR, we are proud to be recognized for our commitment to excellence and innovation in IT services. Over the years, we have received multiple industry awards for our groundbreaking solutions in AI, machine learning, and IT outsourcing. Our dedication to delivering high-impact results has earned us accolades from leading organizations, solidifying our reputation as a trusted partner for businesses of all sizes.
+        <p
+          className="text-center text-[#1E1E1E] mt-1 mx-auto font-normal text-[14px] sm:text-base md:text-lg lg:text-lg"
+          style={{ width: "82%" }}
+        >
+          At AItoXR, we are proud to be recognized for our commitment to
+          excellence and innovation in IT services. Over the years, we have
+          received multiple industry awards for our groundbreaking solutions in
+          AI, machine learning, and IT outsourcing. Our dedication to delivering
+          high-impact results has earned us accolades from leading
+          organizations, solidifying our reputation as a trusted partner for
+          businesses of all sizes.
         </p>
 
         {/* Awards/Icons Row with Infinite Scrolling */}
         <div className="slider-wrapper mt-10 w-[98%] m-auto overflow-hidden">
           <div className="slider flex items-center gap-14">
             {/* Map through images multiple times to ensure seamless scrolling */}
-            {Array(15).fill(awards).flat().map((src, index) => (
-              <div
-                key={index}
-                className="h-[8.125rem] min-w-[100px] min-h-[100px] flex-shrink-0"
-              >
-                <Image src={src} alt={`Award ${index + 1}`} width={130} height={130} />
-              </div>
-            ))}
+            {Array(15)
+              .fill(awards)
+              .flat()
+              .map((src, index) => (
+                <div
+                  key={index}
+                  className="h-[8.125rem] min-w-[100px] min-h-[100px] flex-shrink-0"
+                >
+                  <Image
+                    src={src}
+                    alt={`Award ${index + 1}`}
+                    width={130}
+                    height={130}
+                  />
+                </div>
+              ))}
           </div>
         </div>
       </div>

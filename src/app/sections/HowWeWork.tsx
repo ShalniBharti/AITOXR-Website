@@ -25,9 +25,8 @@
 
 // export default HowWeWork;
 
-
-import React from 'react';
-import Image from 'next/image'; // Using Next.js Image component for responsive images
+import React from "react";
+import Image from "next/image"; // Using Next.js Image component for responsive images
 
 const HowWeWork: React.FC = () => {
   return (

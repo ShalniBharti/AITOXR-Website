@@ -1,5 +1,5 @@
-import React from 'react';
-import Image from 'next/image';
+import React from "react";
+import Image from "next/image";
 
 type InsightsItemsProps = {
   image: string;
@@ -20,9 +20,7 @@ const InsightsItems: React.FC<InsightsItemsProps> = ({
       onClick={onClick}
     >
       {/* Image Section */}
-      <div
-        className="w-[16.46144rem] h-[8.1875rem] rounded-[0.63rem] overflow-hidden flex-shrink-0"
-      >
+      <div className="w-[16.46144rem] h-[8.1875rem] rounded-[0.63rem] overflow-hidden flex-shrink-0">
         <Image
           src={image}
           alt={title}

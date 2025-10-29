@@ -1,15 +1,15 @@
-import React from 'react';
-import Image from 'next/image'; 
+import React from "react";
+import Image from "next/image";
 
 const Slider: React.FC = () => {
   const awards = [
-    '/1.png',
-    '/2.png',
-    '/3.png',
-    '/4.png',
-    '/5.png',
-    '/6.png',
-    '/7.png',
+    "/1.png",
+    "/2.png",
+    "/3.png",
+    "/4.png",
+    "/5.png",
+    "/6.png",
+    "/7.png",
   ];
 
   return (
@@ -19,14 +19,22 @@ const Slider: React.FC = () => {
         <div className="slider-wrapper mt-10 w-[98%] m-auto overflow-hidden">
           <div className="slider flex items-center gap-14">
             {/* Map through images multiple times to ensure seamless scrolling */}
-            {Array(15).fill(awards).flat().map((src, index) => (
-              <div
-                key={index}
-                className="h-[8.125rem] min-w-[100px] min-h-[100px] flex-shrink-0"
-              >
-                <Image src={src} alt={`Award ${index + 1}`} width={100} height={100} />
-              </div>
-            ))}
+            {Array(15)
+              .fill(awards)
+              .flat()
+              .map((src, index) => (
+                <div
+                  key={index}
+                  className="h-[8.125rem] min-w-[100px] min-h-[100px] flex-shrink-0"
+                >
+                  <Image
+                    src={src}
+                    alt={`Award ${index + 1}`}
+                    width={100}
+                    height={100}
+                  />
+                </div>
+              ))}
           </div>
         </div>
       </div>

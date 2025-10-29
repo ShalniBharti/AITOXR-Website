@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import Image from 'next/image';
+import React, { useState } from "react";
+import Image from "next/image";
 
 type ContactCardProps = {
   style?: React.CSSProperties;
@@ -37,12 +37,12 @@ const ContactCard: React.FC<ContactCardProps> = ({
       onMouseLeave={() => setIsHovered(false)}
       style={{
         ...style,
-        backgroundColor: '#ffffff', // Always white unless hovered
-        backgroundImage: 'linear-gradient(to right, #E45D25, #F58E1E)', // Gradient for the hover effect
-        backgroundSize: isHovered ? '100% 100%' : '0% 100%', // Start with no gradient and expand on hover
-        backgroundPosition: 'left center', // Start from the left
-        backgroundRepeat: 'no-repeat', // Prevent background repetition
-        transition: 'background-size 0.5s ease-out', // Smooth transition for background size
+        backgroundColor: "#ffffff", // Always white unless hovered
+        backgroundImage: "linear-gradient(to right, #E45D25, #F58E1E)", // Gradient for the hover effect
+        backgroundSize: isHovered ? "100% 100%" : "0% 100%", // Start with no gradient and expand on hover
+        backgroundPosition: "left center", // Start from the left
+        backgroundRepeat: "no-repeat", // Prevent background repetition
+        transition: "background-size 0.5s ease-out", // Smooth transition for background size
       }}
     >
       {/* Image and Contact Details Section */}
@@ -58,20 +58,21 @@ const ContactCard: React.FC<ContactCardProps> = ({
           />
         </div>
         {/* Heading and Contact Details */}
-        <div className={`flex flex-col items-end transition-all duration-100 ${hoverEffect && isHovered ? 'text-white' : 'text-[#1E1E1E]'}`} 
-        style={{
-          transitionDelay: isHovered ? '0.2s' : '0s', // Delay the text color change slightly
-        }}
+        <div
+          className={`flex flex-col items-end transition-all duration-100 ${hoverEffect && isHovered ? "text-white" : "text-[#1E1E1E]"}`}
+          style={{
+            transitionDelay: isHovered ? "0.2s" : "0s", // Delay the text color change slightly
+          }}
         >
           {/* Heading */}
           <h3
             className={`text-right font-[700] text-[1.25rem] sm:text-[1.75rem] md:text-[2rem] lg:text-[2.25rem] ${
               isHovered
-                ? 'text-white' // On hover, transition to white
-                : 'bg-gradient-to-r from-[#E45D25] to-[#F58E1E] text-transparent bg-clip-text' // Gradient text before hover
+                ? "text-white" // On hover, transition to white
+                : "bg-gradient-to-r from-[#E45D25] to-[#F58E1E] text-transparent bg-clip-text" // Gradient text before hover
             } transition-all duration-300`}
             style={{
-              transitionDelay: isHovered ? '0.05s' : '0s', // Delay the white color change on hover
+              transitionDelay: isHovered ? "0.05s" : "0s", // Delay the white color change on hover
             }}
           >
             {heading}

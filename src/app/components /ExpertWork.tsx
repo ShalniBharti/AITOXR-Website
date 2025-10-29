@@ -1,20 +1,40 @@
-import { forwardRef } from 'react';
-import AnimatedImageGrid from './AnimatedImageGrid';
+import { forwardRef } from "react";
+import AnimatedImageGrid from "./AnimatedImageGrid";
 
 const ExpertWork = forwardRef<HTMLElement>((_, ref) => {
-  const column1 = ["/logos/excel.png", "/logos/wave-movers.png", "/logos/techbiz.png"];
-  const column2 = ["/logos/first-cry.png", "/logos/iit.png", "/logos/macro-world.png"];
-  const column3 = ["/logos/ai-invento.png", "/logos/gateway.png", "/logos/excel.png"];
-  const column4 = ["/logos/techbiz.png", "/logos/first-cry.png", "/logos/wave-movers.png"];
-  const column5 = ["/logos/excel.png", "/logos/wave-movers.png", "/logos/techbiz.png"];
+  const column1 = [
+    "/logos/excel.png",
+    "/logos/wave-movers.png",
+    "/logos/techbiz.png",
+  ];
+  const column2 = [
+    "/logos/first-cry.png",
+    "/logos/iit.png",
+    "/logos/macro-world.png",
+  ];
+  const column3 = [
+    "/logos/ai-invento.png",
+    "/logos/gateway.png",
+    "/logos/excel.png",
+  ];
+  const column4 = [
+    "/logos/techbiz.png",
+    "/logos/first-cry.png",
+    "/logos/wave-movers.png",
+  ];
+  const column5 = [
+    "/logos/excel.png",
+    "/logos/wave-movers.png",
+    "/logos/techbiz.png",
+  ];
 
-  const title = 'Our experts worked in';
-  const highlightedTitlePart = 'worked in';
+  const title = "Our experts worked in";
+  const highlightedTitlePart = "worked in";
   const description =
-    'Our staff augmentation experts work across a diverse range of industries and technologies, integrating seamlessly into your existing teams to deliver specialized solutions.';
+    "Our staff augmentation experts work across a diverse range of industries and technologies, integrating seamlessly into your existing teams to deliver specialized solutions.";
 
   return (
-    <section ref={ref} className='py-8 lg:py-16 w-full'>
+    <section ref={ref} className="py-8 lg:py-16 w-full">
       {/* Title */}
       <h2 className="text-center font-bold text-3xl sm:text-3xl md:text-4xl lg:text-5xl mb-8 sm:mb-10 md:mb-12 lg:mb-16">
         {title.split(highlightedTitlePart)[0]}
@@ -36,6 +56,6 @@ const ExpertWork = forwardRef<HTMLElement>((_, ref) => {
   );
 });
 
-ExpertWork.displayName = 'ExpertWork';
+ExpertWork.displayName = "ExpertWork";
 
 export default ExpertWork;

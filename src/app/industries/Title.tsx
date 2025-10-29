@@ -1,7 +1,7 @@
-'use client';
+"use client";
 
-import React from 'react';
-import Image from 'next/image';
+import React from "react";
+import Image from "next/image";
 
 type IndustrySectionProps = {
   imageSrc: string;
@@ -10,7 +10,12 @@ type IndustrySectionProps = {
   description: string;
 };
 
-const Title: React.FC<IndustrySectionProps> = ({ imageSrc, imageAlt, title, description }) => {
+const Title: React.FC<IndustrySectionProps> = ({
+  imageSrc,
+  imageAlt,
+  title,
+  description,
+}) => {
   return (
     <section className="m-0 p-0 w-full">
       <div className="flex flex-col lg:flex-row items-center justify-between w-full bg-[#E45D25]">

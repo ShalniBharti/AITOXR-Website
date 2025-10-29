@@ -1,27 +1,30 @@
-'use client';
+"use client";
 
-import React, { forwardRef } from 'react';
-import Button from '../components /Button';
-import ContactCard from '../components /ContactCard';
+import React, { forwardRef } from "react";
+import Button from "../components /Button";
+import ContactCard from "../components /ContactCard";
 
-const Office1 = 'INDIA'
-const mainAddress1 = '624 New Dahsmesh Nagar Tehsil';
-const additionalAddress1 ='Road, Zirakpur, SAS Nagar,';
-const phoneNumber1 = 'Mohali, Punjab';
+const Office1 = "INDIA";
+const mainAddress1 = "624 New Dahsmesh Nagar Tehsil";
+const additionalAddress1 = "Road, Zirakpur, SAS Nagar,";
+const phoneNumber1 = "Mohali, Punjab";
 
-const Office2 = 'CANADA'
-const mainAddress2 = '26 Matthews Gate,  Mississauga';
-const additionalAddress2 ='ON L5B 3C4, Canada';
-const phoneNumber2 = '+91 9876-082332';
+const Office2 = "CANADA";
+const mainAddress2 = "26 Matthews Gate,  Mississauga";
+const additionalAddress2 = "ON L5B 3C4, Canada";
+const phoneNumber2 = "+91 9876-082332";
 
-const Office3 = 'USA'
-const mainAddress3 = '26 Matthews Gate,  Mississauga,';
-const additionalAddress3 ='ON L5B 3C4, USA';
-const phoneNumber3 = '+91 9876-082332';
+const Office3 = "USA";
+const mainAddress3 = "26 Matthews Gate,  Mississauga,";
+const additionalAddress3 = "ON L5B 3C4, USA";
+const phoneNumber3 = "+91 9876-082332";
 
 const Contact = forwardRef<HTMLElement>((_, ref) => {
   return (
-    <section ref={ref} className="w-full py-8 lg:py-16 flex justify-center items-start bg-white m-auto">
+    <section
+      ref={ref}
+      className="w-full py-8 lg:py-16 flex justify-center items-start bg-white m-auto"
+    >
       <div className=" w-[82%]">
         {/* Section Title */}
         <h2 className="text-center text-[#1E1E1E] font-bold text-3xl sm:text-3xl md:text-4xl lg:text-5xl mb-8 sm:mb-10 md:mb-12 lg:mb-16">
@@ -30,7 +33,8 @@ const Contact = forwardRef<HTMLElement>((_, ref) => {
 
         {/* Description */}
         <p className="text-center text-[#1E1E1E] text-base sm:text-lg md:text-xl lg:text-[1.125rem] font-normal leading-[167%] mx-auto w-[90%] mb-12">
-          We&apos;re enthusiastic about collaborating with you to bring your vision to life.
+          We&apos;re enthusiastic about collaborating with you to bring your
+          vision to life.
         </p>
 
         {/* Form and Right Column */}
@@ -73,9 +77,14 @@ const Contact = forwardRef<HTMLElement>((_, ref) => {
               ></textarea>
 
               {/* Button */}
-              <Button variant="fill" label="Let's Connect" onClick={() => alert('Message sent!')} style={{
-                alignSelf:"flex-start"
-              }}/>
+              <Button
+                variant="fill"
+                label="Let's Connect"
+                onClick={() => alert("Message sent!")}
+                style={{
+                  alignSelf: "flex-start",
+                }}
+              />
             </form>
           </div>
 
@@ -85,36 +94,36 @@ const Contact = forwardRef<HTMLElement>((_, ref) => {
             <div className="w-full h-full flex-col justify-between items-center space-y-4">
               <ContactCard
                 image="/india.svg" // Use a valid path from your public folder
-                hoverImage='/india_white.svg'
+                hoverImage="/india_white.svg"
                 heading={Office1}
                 hoverEffect
                 contactDetail={{
                   mainAddress: mainAddress1,
                   additional: additionalAddress1,
-                  phoneNumber: phoneNumber1
+                  phoneNumber: phoneNumber1,
                 }}
               />
 
-                <ContactCard
+              <ContactCard
                 image="/canada.svg" // Use a valid path from your public folder
-                hoverImage='/canada_white.svg'
+                hoverImage="/canada_white.svg"
                 heading={Office2}
                 hoverEffect
                 contactDetail={{
                   mainAddress: mainAddress2,
                   additional: additionalAddress2,
-                  phoneNumber: phoneNumber2
+                  phoneNumber: phoneNumber2,
                 }}
               />
-               <ContactCard
+              <ContactCard
                 image="/us.svg" // Use a valid path from your public folder
-                hoverImage='/usa_white.svg'
+                hoverImage="/usa_white.svg"
                 heading={Office3}
                 hoverEffect
                 contactDetail={{
                   mainAddress: mainAddress3,
                   additional: additionalAddress3,
-                  phoneNumber: phoneNumber3
+                  phoneNumber: phoneNumber3,
                 }}
               />
             </div>
@@ -125,6 +134,6 @@ const Contact = forwardRef<HTMLElement>((_, ref) => {
   );
 });
 
-Contact.displayName = 'Contact';
+Contact.displayName = "Contact";
 
 export default Contact;

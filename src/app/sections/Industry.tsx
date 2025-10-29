@@ -1,73 +1,73 @@
-import React, { forwardRef } from 'react';
-import Grid from '../components /Grid';
+import React, { forwardRef } from "react";
+import Grid from "../components /Grid";
 
 const Industry = forwardRef<HTMLElement, object>((_, ref) => {
   const items = [
     {
-      src: '/pizza.png',
-      alt: 'Image 1',
-      label: 'Food & Restaurants',
+      src: "/pizza.png",
+      alt: "Image 1",
+      label: "Food & Restaurants",
     },
     {
-      src: '/health.png',
-      alt: 'Image 2',
-      label: 'Sports & Fitness',
+      src: "/health.png",
+      alt: "Image 2",
+      label: "Sports & Fitness",
     },
     {
-      src: '/banking.png',
-      alt: 'Image 3',
-      label: 'Finance & Banking',
+      src: "/banking.png",
+      alt: "Image 3",
+      label: "Finance & Banking",
     },
     {
-      src: '/estate.png',
-      alt: 'Image 4',
-      label: 'Real Estate',
+      src: "/estate.png",
+      alt: "Image 4",
+      label: "Real Estate",
     },
     {
-      src: '/mobility.png',
-      alt: 'Image 5',
-      label: 'Enterprise Mobility',
+      src: "/mobility.png",
+      alt: "Image 5",
+      label: "Enterprise Mobility",
     },
     {
-      src: '/travel.png',
-      alt: 'Image 6',
-      label: 'Travel & Tourism',
+      src: "/travel.png",
+      alt: "Image 6",
+      label: "Travel & Tourism",
     },
     {
-      src: '/transport.png',
-      alt: 'Image 7',
-      label: 'Transport & Logistic',
+      src: "/transport.png",
+      alt: "Image 7",
+      label: "Transport & Logistic",
     },
     {
-      src: '/retail.png',
-      alt: 'Image 8',
-      label: 'E-commerce & Retail',
+      src: "/retail.png",
+      alt: "Image 8",
+      label: "E-commerce & Retail",
     },
     {
-      src: '/healthcare.png',
-      alt: 'Image 9',
-      label: 'Healthcare',
+      src: "/healthcare.png",
+      alt: "Image 9",
+      label: "Healthcare",
     },
     {
-      src: '/appdev.png',
-      alt: 'Image 10',
-      label: 'App Development',
+      src: "/appdev.png",
+      alt: "Image 10",
+      label: "App Development",
     },
     {
-      src: '/education.png',
-      alt: 'Image 11',
-      label: 'Education Service',
+      src: "/education.png",
+      alt: "Image 11",
+      label: "Education Service",
     },
     {
-      src: '/media.png',
-      alt: 'Image 12',
-      label: 'Media & Entertainment',
+      src: "/media.png",
+      alt: "Image 12",
+      label: "Media & Entertainment",
     },
   ];
 
   const handleItemClick = (label: string) => {
     const route = `/industries?industry=${encodeURIComponent(label)}`;
-    window.open(route, '_blank');
+    window.open(route, "_blank");
   };
 
   return (
@@ -79,13 +79,17 @@ const Industry = forwardRef<HTMLElement, object>((_, ref) => {
 
       {/* Grid Section */}
       <div className="mx-auto w-[82%] text-[#1E1E1E]">
-        <Grid variant={'secondary'} items={items} onClick={handleItemClick} defaultOpacity={1}/>
+        <Grid
+          variant={"secondary"}
+          items={items}
+          onClick={handleItemClick}
+          defaultOpacity={1}
+        />
       </div>
     </section>
   );
 });
 
-Industry.displayName = 'Industry';
-
+Industry.displayName = "Industry";
 
 export default Industry;

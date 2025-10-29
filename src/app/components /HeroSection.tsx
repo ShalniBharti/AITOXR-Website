@@ -35,11 +35,10 @@
 //     router.push(route); // Navigate programmatically to the route
 //   };
 
-
 //   return (
 //     <section
 //       className="relative w-full h-screen -mt-[73px] overflow-hidden"
-//       style={{ 
+//       style={{
 //        backgroundImage: `url(${backgroundImage})`,
 //        backgroundSize: 'cover',
 //        backgroundPosition: 'center',
@@ -56,8 +55,8 @@
 //         {/* Paragraph 1 */}
 //         <p className="flex items-center text-white font-normal text-[18px] sm:text-[20px] lg:text-[24px] mb-4">
 //           {paragraphText1}
-//           <Image 
-//             src="/upIcon.svg" 
+//           <Image
+//             src="/upIcon.svg"
 //             alt="growth icon"
 //             height={22}
 //             width={20}
@@ -98,14 +97,13 @@
 
 // export default HeroSection;
 
+"use client";
 
-'use client';
-
-import React, { useEffect, useState } from 'react';
-import Image from 'next/image';
-import Button from './Button'; // Assuming Button component exists
-import { useRouter } from 'next/navigation';
-import Slider from './Slider';
+import React, { useEffect, useState } from "react";
+import Image from "next/image";
+import Button from "./Button"; // Assuming Button component exists
+import { useRouter } from "next/navigation";
+import Slider from "./Slider";
 
 type HeroSectionProps = {
   backgroundImage?: string;
@@ -136,47 +134,45 @@ const HeroSection: React.FC<HeroSectionProps> = ({
     router.push(route); // Navigate programmatically to the route
   };
 
-
   const [gradientStyle, setGradientStyle] = useState({});
 
   useEffect(() => {
     const updateGradient = () => {
       if (window.innerWidth >= 1024) {
         setGradientStyle({
-          background: 'linear-gradient(90deg, #000000 0%, rgba(0, 0, 0, 0.7) 51.3%, rgba(0, 0, 0, 0) 100%)',
+          background:
+            "linear-gradient(90deg, #000000 0%, rgba(0, 0, 0, 0.7) 51.3%, rgba(0, 0, 0, 0) 100%)",
         });
       } else {
         setGradientStyle({
-          background: 'transparent',
+          background: "transparent",
         });
       }
     };
 
     updateGradient(); // Set gradient on initial render
-    window.addEventListener('resize', updateGradient); // Update gradient on resize
+    window.addEventListener("resize", updateGradient); // Update gradient on resize
 
     return () => {
-      window.removeEventListener('resize', updateGradient); // Cleanup event listener on component unmount
+      window.removeEventListener("resize", updateGradient); // Cleanup event listener on component unmount
     };
   }, []);
 
-
   return (
-    <section
-      className="relative w-full lg:h-screen -mt-[75px] overflow-hidden lg:border-b-[10px]  "
-    >
+    <section className="relative w-full lg:h-screen -mt-[75px] overflow-hidden lg:border-b-[10px]  ">
       {/* Background Image with Overlay */}
       <div className="relative w-full h-[48vh] lg:h-full overflow-hidden">
         <div className="absolute inset-0 lg:top-0 top-[6%] w-full h-full lg:clip-none clip-ellipse">
           <Image
-            src={backgroundImage || '/heroImage.jpg'}
+            src={backgroundImage || "/heroImage.jpg"}
             alt="Hero Background"
             fill
             className="object-cover object-center w-full h-full"
             priority
             sizes="100vw"
           />
-          <div className="absolute inset-0 clip-ellipse"
+          <div
+            className="absolute inset-0 clip-ellipse"
             style={gradientStyle}
           ></div>
         </div>
@@ -194,7 +190,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
             width={20}
             className="ml-2 sm:ml-4 cursor-pointer"
             sizes="(max-width: 768px) 18px, (max-width: 1200px) 20px, 22px"
-            onClick={() => handleClick('/')}
+            onClick={() => handleClick("/")}
           />
         </p>
 
@@ -214,7 +210,11 @@ const HeroSection: React.FC<HeroSectionProps> = ({
 
         {/* Button - Hidden on <1024px */}
         <div className="hidden lg:block">
-          <Button variant="default" label={buttonLabel} onClick={onButtonClick} />
+          <Button
+            variant="default"
+            label={buttonLabel}
+            onClick={onButtonClick}
+          />
         </div>
       </div>
 
@@ -229,7 +229,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
             height={18}
             width={16}
             className="ml-2 cursor-pointer"
-            onClick={() => handleClick('/')}
+            onClick={() => handleClick("/")}
           />
         </p>
 

@@ -1,7 +1,7 @@
-'use client';
+"use client";
 
-import React from 'react';
-import { FiChevronRight } from 'react-icons/fi'; // Use this for the side angle icon
+import React from "react";
+import { FiChevronRight } from "react-icons/fi"; // Use this for the side angle icon
 
 type SubItemListProps = {
   onClick?: () => void;
@@ -9,7 +9,11 @@ type SubItemListProps = {
   description: string;
 };
 
-const SubItemList: React.FC<SubItemListProps> = ({ onClick, heading, description }) => {
+const SubItemList: React.FC<SubItemListProps> = ({
+  onClick,
+  heading,
+  description,
+}) => {
   return (
     <div
       className="w-[23.625rem] h-[5rem] border-[1.5px] border-[#E45D25] rounded-[0.625rem] p-2 px-4 flex justify-between items-center cursor-pointer"
@@ -20,9 +24,9 @@ const SubItemList: React.FC<SubItemListProps> = ({ onClick, heading, description
         <h3
           className="text-[1.25rem] font-bold mb-1"
           style={{
-            background: 'linear-gradient(270deg, #F58E1E 33.76%, #E45D25 100%)',
-            WebkitBackgroundClip: 'text',
-            WebkitTextFillColor: 'transparent',
+            background: "linear-gradient(270deg, #F58E1E 33.76%, #E45D25 100%)",
+            WebkitBackgroundClip: "text",
+            WebkitTextFillColor: "transparent",
           }}
         >
           {heading}
@@ -32,7 +36,7 @@ const SubItemList: React.FC<SubItemListProps> = ({ onClick, heading, description
           {description}
         </p>
       </div>
-      
+
       {/* Side Angle Icon */}
       <div className="text-[#E45D25]">
         <FiChevronRight size={24} />

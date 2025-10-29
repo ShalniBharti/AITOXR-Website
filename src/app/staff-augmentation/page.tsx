@@ -1,20 +1,20 @@
-'use client'; // You can remove this if the page doesn't require client-side rendering
+"use client"; // You can remove this if the page doesn't require client-side rendering
 
-import React, { useEffect, useRef, useState } from 'react';
-import Image from 'next/image';
-import HeroSection from '../components /HeroSection';
-import AboutSection from '../components /AboutSection';
-import Industry from '../sections/Industry';
-import FaqSection from '../sections/FaqSection';
+import React, { useEffect, useRef, useState } from "react";
+import Image from "next/image";
+import HeroSection from "../components /HeroSection";
+import AboutSection from "../components /AboutSection";
+import Industry from "../sections/Industry";
+import FaqSection from "../sections/FaqSection";
 // import Testimonials from '../sections/Testimonials';
-import Awards from '../sections/Awards';
-import Contact from '../sections/Contact';
-import BlogPost from '../sections/BlogPost';
-import WhyAugment from '../components /WhyAugment';
-import BlogPostCard from '../components /BlogPostCard';
-import ExpertWork from '../components /ExpertWork';
-import { AnimatePresence, motion } from 'framer-motion';
-import Testimonials from '../sections/Testimonials';
+import Awards from "../sections/Awards";
+import Contact from "../sections/Contact";
+import BlogPost from "../sections/BlogPost";
+import WhyAugment from "../components /WhyAugment";
+import BlogPostCard from "../components /BlogPostCard";
+import ExpertWork from "../components /ExpertWork";
+import { AnimatePresence, motion } from "framer-motion";
+import Testimonials from "../sections/Testimonials";
 
 const StaffAugmentation: React.FC = () => {
   const AboutSectionRef = useRef<HTMLElement>(null);
@@ -27,29 +27,44 @@ const StaffAugmentation: React.FC = () => {
   const ContactSectionRef = useRef<HTMLElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
 
-
-
   const heroSectionProps = {
-    backgroundImage: '/staff-hero.jpg', // Provide the path to the background image
-    paragraphText1: 'Create. Collaborate. Develop.', // Primary text
-    heroSectionTextLine1: 'Accelerate Your Roadmap',
-    heroSectionTextLine2: 'With Our Vetted',
-    heroSectionTextLine3: 'Nearshore Tech Talent.',
-    paragraphText2: 'Access 4,000+ timezone aligned software engineers with experience in 100+ technologies.',
-    buttonLabel: 'Schedule a Call',
-    logoTitle: 'Our experts have been working alongside in-house teams',
-    onButtonClick: () => alert('Button clicked!'),
+    backgroundImage: "/staff-hero.jpg", // Provide the path to the background image
+    paragraphText1: "Create. Collaborate. Develop.", // Primary text
+    heroSectionTextLine1: "Accelerate Your Roadmap",
+    heroSectionTextLine2: "With Our Vetted",
+    heroSectionTextLine3: "Nearshore Tech Talent.",
+    paragraphText2:
+      "Access 4,000+ timezone aligned software engineers with experience in 100+ technologies.",
+    buttonLabel: "Schedule a Call",
+    logoTitle: "Our experts have been working alongside in-house teams",
+    onButtonClick: () => alert("Button clicked!"),
   };
 
   // About section data
   const aboutItems = [
-    { id: 1, title: 'What is Staff Augmentation?', content: 'Details about our history' },
-    { id: 2, title: 'Benefits of Staff Augmentation', content: 'Details about our mission' },
-    { id: 3, title: 'What we provide?', content: 'Details about our vision' },
-    { id: 4, title: 'Why you need staff augmentation?', content: 'Details about our team' },
-    { id: 5, title: 'Our experts work in...', content: 'Details about our team' },
-    { id: 6, title: 'Schedule a call', content: 'Details about our team' },
-    { id: 7, title: 'Related Insights', content: 'Details about our team' },
+    {
+      id: 1,
+      title: "What is Staff Augmentation?",
+      content: "Details about our history",
+    },
+    {
+      id: 2,
+      title: "Benefits of Staff Augmentation",
+      content: "Details about our mission",
+    },
+    { id: 3, title: "What we provide?", content: "Details about our vision" },
+    {
+      id: 4,
+      title: "Why you need staff augmentation?",
+      content: "Details about our team",
+    },
+    {
+      id: 5,
+      title: "Our experts work in...",
+      content: "Details about our team",
+    },
+    { id: 6, title: "Schedule a call", content: "Details about our team" },
+    { id: 7, title: "Related Insights", content: "Details about our team" },
   ];
 
   const paragraphContent = `Staff Augmentation is a flexible staffing solution that allows businesses to bring in external talent to fill specific roles or skill gaps in their teams. This approach is ideal for companies that need specialized expertise on a temporary basis, such as software development, design, or marketing.
@@ -58,76 +73,85 @@ Staff augmentation also provides flexibility in managing workforce size, allowin
 For businesses looking to remain agile and competitive, staff augmentation offers a strategic way to manage talent acquisition. 
 `;
 
-
   const handleSectionChange = (id: number) => {
     if (id === 2 && benefitsSectionRef.current) {
-      benefitsSectionRef.current.scrollIntoView({ behavior: 'smooth' });
+      benefitsSectionRef.current.scrollIntoView({ behavior: "smooth" });
     } else if (id === 4 && whyAugmentSectionRef.current) {
-      whyAugmentSectionRef.current.scrollIntoView({ behavior: 'smooth' });
+      whyAugmentSectionRef.current.scrollIntoView({ behavior: "smooth" });
     } else if (id === 3 && WhatWeProvideSectionRef.current) {
-      WhatWeProvideSectionRef.current.scrollIntoView({ behavior: 'smooth' });
+      WhatWeProvideSectionRef.current.scrollIntoView({ behavior: "smooth" });
     } else if (id === 6 && ContactSectionRef.current) {
-      ContactSectionRef.current.scrollIntoView({ behavior: 'smooth' });
+      ContactSectionRef.current.scrollIntoView({ behavior: "smooth" });
+    } else if (id === 1 && AboutSectionRef.current) {
+      AboutSectionRef.current.scrollIntoView({ behavior: "smooth" });
+    } else if (id === 5 && ExpertWorkSectionRef.current) {
+      ExpertWorkSectionRef.current.scrollIntoView({ behavior: "smooth" });
     }
-    else if (id === 1 && AboutSectionRef.current) {
-      AboutSectionRef.current.scrollIntoView({ behavior: 'smooth' });
-    }
-    else if (id === 5 && ExpertWorkSectionRef.current) {
-      ExpertWorkSectionRef.current.scrollIntoView({ behavior: 'smooth' });
-    }
-
-
   };
 
   const visibleProjects = [
     {
       bgImage: "/web.jpg",
       topic: "AI/ML Engineer",
-      description: "Staff augmentation is the process of adding talent to your existing team through a third party.",
+      description:
+        "Staff augmentation is the process of adding talent to your existing team through a third party.",
     },
     {
       bgImage: "/web.jpg",
       topic: "Data Science",
-      description: "Staff augmentation is the process of adding talent to your existing team through a third party.",
+      description:
+        "Staff augmentation is the process of adding talent to your existing team through a third party.",
     },
     {
       bgImage: "/web.jpg",
       topic: "Web Development",
-      description: "Staff augmentation is the process of adding talent to your existing team through a third party.",
+      description:
+        "Staff augmentation is the process of adding talent to your existing team through a third party.",
     },
     {
       bgImage: "/web.jpg",
       topic: "AI/ML Engineer",
-      description: "Staff augmentation is the process of adding talent to your existing team through a third party.",
+      description:
+        "Staff augmentation is the process of adding talent to your existing team through a third party.",
     },
     {
       bgImage: "/web.jpg",
       topic: "Data Science",
-      description: "Staff augmentation is the process of adding talent to your existing team through a third party.",
+      description:
+        "Staff augmentation is the process of adding talent to your existing team through a third party.",
     },
     {
       bgImage: "/web.jpg",
       topic: "Web Development",
-      description: "Staff augmentation is the process of adding talent to your existing team through a third party.",
+      description:
+        "Staff augmentation is the process of adding talent to your existing team through a third party.",
     },
   ];
 
   const faqItems = [
     {
-      question: 'How does staff augmentation integrate with our existing DevOps pipeline?',
-      answer: 'Staff augmentation provides professionals who are experienced in integrating seamlessly with your existing CI/CD pipelines. They can adapt quickly to your development environment and implement automation tools like Jenkins, Docker, or Kubernetes to ensure smooth workflows.',
+      question:
+        "How does staff augmentation integrate with our existing DevOps pipeline?",
+      answer:
+        "Staff augmentation provides professionals who are experienced in integrating seamlessly with your existing CI/CD pipelines. They can adapt quickly to your development environment and implement automation tools like Jenkins, Docker, or Kubernetes to ensure smooth workflows.",
     },
     {
-      question: 'Can augmented staff handle niche AI/ML development tasks within ongoing projects?',
-      answer: 'Absolutely, we have specialists skilled in AI/ML, including model deployment and algorithm tuning. Our augmented teams can join at any phase, contributing to AI/ML tasks such as neural network design, data pipeline optimization, and advanced analytics.',
+      question:
+        "Can augmented staff handle niche AI/ML development tasks within ongoing projects?",
+      answer:
+        "Absolutely, we have specialists skilled in AI/ML, including model deployment and algorithm tuning. Our augmented teams can join at any phase, contributing to AI/ML tasks such as neural network design, data pipeline optimization, and advanced analytics.",
     },
     {
-      question: 'What is the typical onboarding process for a senior developer through staff augmentation?',
-      answer: 'The onboarding process includes an in-depth understanding of your project architecture, coding standards, and toolsets. We ensure the developer is familiar with your version control (Git), agile methodologies, and participates in sprint planning meetings from day one.',
+      question:
+        "What is the typical onboarding process for a senior developer through staff augmentation?",
+      answer:
+        "The onboarding process includes an in-depth understanding of your project architecture, coding standards, and toolsets. We ensure the developer is familiar with your version control (Git), agile methodologies, and participates in sprint planning meetings from day one.",
     },
     {
-      question: 'How does staff augmentation handle IP protection and data confidentiality?',
-      answer: 'We adhere to stringent NDA agreements and industry-standard practices, ensuring all IP rights and sensitive data are fully protected. Secure data handling is a top priority, and we align with your internal compliance protocols.',
+      question:
+        "How does staff augmentation handle IP protection and data confidentiality?",
+      answer:
+        "We adhere to stringent NDA agreements and industry-standard practices, ensuring all IP rights and sensitive data are fully protected. Secure data handling is a top priority, and we align with your internal compliance protocols.",
     },
   ];
 
@@ -154,7 +178,10 @@ For businesses looking to remain agile and competitive, staff augmentation offer
         ref={AboutSectionRef}
       />
 
-      <section ref={benefitsSectionRef} className="bg-[#F3F3F3] py-8 lg:py-16 m-auto w-full">
+      <section
+        ref={benefitsSectionRef}
+        className="bg-[#F3F3F3] py-8 lg:py-16 m-auto w-full"
+      >
         {/* Title */}
         <h2 className="text-center text-[#1E1E1E] font-bold text-3xl sm:text-3xl md:text-4xl lg:text-[3rem] mb-4">
           Benefits of Staff <span className="text-[#E45D25]">Augmentation</span>
@@ -162,47 +189,57 @@ For businesses looking to remain agile and competitive, staff augmentation offer
 
         {/* Paragraph */}
         <p className="text-center text-[#1E1E1E] text-base sm:text-lg md:text-xl lg:text-[1.125rem] w-[82%] m-auto mb-8">
-          Staff augmentation is the process of adding talent to your existing team through a third party. This could be anything from 10 engineers joining 10 different teams, to a single developer with niche expertise.
+          Staff augmentation is the process of adding talent to your existing
+          team through a third party. This could be anything from 10 engineers
+          joining 10 different teams, to a single developer with niche
+          expertise.
         </p>
 
         {/* Benefits Icons Grid */}
         <div className="grid grid-cols-2 gap-8 lg:flex lg:justify-center lg:gap-16 w-[82%] m-auto">
           {/* Benefit 1 */}
-          <div
-            className="min-w-[178px] h-[140px] border-[2px] border-[#E45D25] rounded-[20px] flex flex-col items-center justify-center p-4"
-          >
+          <div className="min-w-[178px] h-[140px] border-[2px] border-[#E45D25] rounded-[20px] flex flex-col items-center justify-center p-4">
             <Image src="/badge.svg" alt="badge icon" height={69} width={69} />
-            <h3 className="text-center text-[#1E1E1E] text-[14px] font-medium mt-4">TOP Experts</h3>
+            <h3 className="text-center text-[#1E1E1E] text-[14px] font-medium mt-4">
+              TOP Experts
+            </h3>
           </div>
 
           {/* Benefit 2 */}
-          <div
-            className="min-w-[178px] h-[140px] border-[2px] border-[#E45D25] rounded-[20px] flex flex-col items-center justify-center p-4"
-          >
+          <div className="min-w-[178px] h-[140px] border-[2px] border-[#E45D25] rounded-[20px] flex flex-col items-center justify-center p-4">
             <Image src="/chatting.svg" alt="chat icon" height={69} width={69} />
-            <h3 className="text-center text-[#1E1E1E] text-[14px] font-medium mt-4">Streamline <br/> Communication</h3>
+            <h3 className="text-center text-[#1E1E1E] text-[14px] font-medium mt-4">
+              Streamline <br /> Communication
+            </h3>
           </div>
 
           {/* Benefit 3 */}
-          <div
-            className="min-w-[178px] h-[140px] border-[2px] border-[#E45D25] rounded-[20px] flex flex-col items-center justify-center p-2"
-          >
-            <Image src="/time-left.svg" alt="watch icon" height={57} width={57} />
-            <h3 className="text-center text-[#1E1E1E] text-[14px] font-medium mt-4">Saves <br /> Recruitment Time</h3>
+          <div className="min-w-[178px] h-[140px] border-[2px] border-[#E45D25] rounded-[20px] flex flex-col items-center justify-center p-2">
+            <Image
+              src="/time-left.svg"
+              alt="watch icon"
+              height={57}
+              width={57}
+            />
+            <h3 className="text-center text-[#1E1E1E] text-[14px] font-medium mt-4">
+              Saves <br /> Recruitment Time
+            </h3>
           </div>
 
           {/* Benefit 4 */}
-          <div
-            className="min-w-[178px] h-[140px] border-[2px] border-[#E45D25] rounded-[20px] flex flex-col items-center justify-center p-4"
-          >
+          <div className="min-w-[178px] h-[140px] border-[2px] border-[#E45D25] rounded-[20px] flex flex-col items-center justify-center p-4">
             <Image src="/heart.svg" alt="heart icon" height={62} width={62} />
-            <h3 className="text-center text-[#1E1E1E] text-[14px] font-medium mt-4">Healthy <br /> Team</h3>
+            <h3 className="text-center text-[#1E1E1E] text-[14px] font-medium mt-4">
+              Healthy <br /> Team
+            </h3>
           </div>
         </div>
       </section>
 
-
-      <section ref={WhatWeProvideSectionRef} className="py-8 lg:py-16 w-full m-auto">
+      <section
+        ref={WhatWeProvideSectionRef}
+        className="py-8 lg:py-16 w-full m-auto"
+      >
         {/* Heading */}
         <h2 className="text-center text-[#1E1E1E] font-bold text-3xl sm:text-3xl md:text-4xl lg:text-5xl leading-[145%] mb-8">
           {title.split(highlightedTitlePart)[0]}
@@ -242,19 +279,26 @@ For businesses looking to remain agile and competitive, staff augmentation offer
               >
                 {visibleProjects[activeIndex] && (
                   <BlogPostCard
-                    bgImage={visibleProjects[activeIndex]?.bgImage || visibleProjects[0]?.bgImage}
-                    topic={visibleProjects[activeIndex]?.topic || visibleProjects[0]?.topic}
-                    description={visibleProjects[activeIndex]?.description || visibleProjects[0]?.description}
+                    bgImage={
+                      visibleProjects[activeIndex]?.bgImage ||
+                      visibleProjects[0]?.bgImage
+                    }
+                    topic={
+                      visibleProjects[activeIndex]?.topic ||
+                      visibleProjects[0]?.topic
+                    }
+                    description={
+                      visibleProjects[activeIndex]?.description ||
+                      visibleProjects[0]?.description
+                    }
                     type="project"
                   />
                 )}
-
               </motion.div>
             </AnimatePresence>
           </div>
         </div>
       </section>
-
 
       <WhyAugment ref={whyAugmentSectionRef} />
 
@@ -264,11 +308,10 @@ For businesses looking to remain agile and competitive, staff augmentation offer
       <Industry ref={IndustrySectionRef} />
 
       {/* Client Testimonials */}
-      <Testimonials/>
+      <Testimonials />
 
       {/* FAQs */}
       <FaqSection faqItems={faqItems} />
-
 
       {/* Awards and recognition */}
       <Awards />
@@ -278,8 +321,6 @@ For businesses looking to remain agile and competitive, staff augmentation offer
 
       {/* Blog Post */}
       <BlogPost />
-
-
     </>
   );
 };

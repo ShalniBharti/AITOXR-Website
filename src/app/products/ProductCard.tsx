@@ -2,7 +2,7 @@
 
 // import React from 'react';
 // import Image from 'next/image';
-// import Button from '../components /Button'; 
+// import Button from '../components /Button';
 
 // type ProductCardProps = {
 //   imageSrc: string;
@@ -78,7 +78,6 @@
 // };
 
 // export default ProductCard;
-
 
 // 'use client';
 
@@ -170,19 +169,18 @@
 //           </div>
 //         </div>
 //       </div>
-      
+
 //     </section>
 //   );
 // };
 
 // export default ProductCard;
 
+"use client";
 
-'use client';
-
-import React, { useEffect, useState } from 'react';
-import Image from 'next/image';
-import Button from '../components /Button'; // Adjusted the path for Button component
+import React, { useEffect, useState } from "react";
+import Image from "next/image";
+import Button from "../components /Button"; // Adjusted the path for Button component
 
 type ProductCardProps = {
   imageSrc: string;
@@ -203,7 +201,7 @@ const ProductCard: React.FC<ProductCardProps> = ({
   buttonLabel,
   onButtonClick,
   imageOnRight = false, // Default to false
-  backgroundColor = 'white',
+  backgroundColor = "white",
 }) => {
   const [isMobile, setIsMobile] = useState(false);
 
@@ -217,17 +215,19 @@ const ProductCard: React.FC<ProductCardProps> = ({
     handleResize();
 
     // Add event listener to resize
-    window.addEventListener('resize', handleResize);
+    window.addEventListener("resize", handleResize);
 
     // Cleanup event listener on component unmount
     return () => {
-      window.removeEventListener('resize', handleResize);
+      window.removeEventListener("resize", handleResize);
     };
   }, []);
 
   return (
     <section className="py-8" style={{ backgroundColor }}>
-      <div className={`flex flex-col lg:flex-row ${imageOnRight && !isMobile ? 'lg:flex-row-reverse' : ''} md:gap-8 items-center justify-between p-8 w-[82%] m-auto`}>
+      <div
+        className={`flex flex-col lg:flex-row ${imageOnRight && !isMobile ? "lg:flex-row-reverse" : ""} md:gap-8 items-center justify-between p-8 w-[82%] m-auto`}
+      >
         {/* Title for mobile screens */}
         <h1 className="block lg:hidden text-xl sm:text-2xl md:text-3xl font-bold lg:text-3xl text-center lg:text-left xl:text-4xl mb-4 lg:mb-[4%] xl:mb-[10%] 2xl:mb-[7%]">
           {title}
@@ -257,7 +257,10 @@ const ProductCard: React.FC<ProductCardProps> = ({
           {/* Bullet Points */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
             {bulletPoints.map((point, index) => (
-              <div key={index} className="text-sm sm:text-base md:text-base lg:text-base xl:text-lg font-medium">
+              <div
+                key={index}
+                className="text-sm sm:text-base md:text-base lg:text-base xl:text-lg font-medium"
+              >
                 • {point}
               </div>
             ))}
@@ -266,7 +269,7 @@ const ProductCard: React.FC<ProductCardProps> = ({
           {/* Button */}
           <div className="mb-4 lg:mb-[4%] xl:mb-[10%] 2xl:mb-[7%] text-left">
             <Button
-              variant={isMobile ? 'fill' : 'default'}
+              variant={isMobile ? "fill" : "default"}
               label={buttonLabel}
               onClick={onButtonClick}
             />

@@ -70,24 +70,29 @@
 
 // export default BlogPostCard;
 
-
-import React from 'react';
-import Image from 'next/image';
-import Button from './Button'; // Assuming you have the Button component created already
+import React from "react";
+import Image from "next/image";
+import Button from "./Button"; // Assuming you have the Button component created already
 
 type BlogPostCardProps = {
   bgImage: string;
   topic: string;
-  type?: 'blog' | 'project';
+  type?: "blog" | "project";
   description?: string;
   className?: string; // Optional className prop for external styling
 };
 
-const BlogPostCard: React.FC<BlogPostCardProps> = ({ bgImage, topic, type = 'blog', description, className }) => {
+const BlogPostCard: React.FC<BlogPostCardProps> = ({
+  bgImage,
+  topic,
+  type = "blog",
+  description,
+  className,
+}) => {
   return (
     <div
       className={`relative rounded-xl overflow-hidden ${className}`} // Apply className prop here
-      style={{ width: '100%', height: '32.3125rem', minWidth: '377px' }} // Fixed width and height
+      style={{ width: "100%", height: "32.3125rem", minWidth: "377px" }} // Fixed width and height
     >
       {/* Background Image */}
       <Image
@@ -105,7 +110,7 @@ const BlogPostCard: React.FC<BlogPostCardProps> = ({ bgImage, topic, type = 'blo
 
       {/* Content */}
       <div className="absolute inset-0 flex flex-col justify-end items-center p-4 pb-10">
-        {type === 'blog' ? (
+        {type === "blog" ? (
           <>
             {/* Blog Topic */}
             <h2 className="text-white text-center text-[28px] font-medium leading-[145%] mb-6">
@@ -114,8 +119,8 @@ const BlogPostCard: React.FC<BlogPostCardProps> = ({ bgImage, topic, type = 'blo
             {/* Read More Button */}
             <Button
               label="Read Here"
-              style={{ paddingLeft: '36px', paddingRight: '36px' }}
-              onClick={() => alert('Read More clicked!')}
+              style={{ paddingLeft: "36px", paddingRight: "36px" }}
+              onClick={() => alert("Read More clicked!")}
             />
           </>
         ) : (
@@ -132,8 +137,8 @@ const BlogPostCard: React.FC<BlogPostCardProps> = ({ bgImage, topic, type = 'blo
             <Button
               variant="default"
               label="View Project"
-              style={{ paddingLeft: '36px', paddingRight: '36px' }}
-              onClick={() => alert('View Project clicked!')}
+              style={{ paddingLeft: "36px", paddingRight: "36px" }}
+              onClick={() => alert("View Project clicked!")}
             />
           </>
         )}

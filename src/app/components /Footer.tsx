@@ -1,18 +1,17 @@
 /* eslint-disable react/jsx-no-undef */
 
-'use client';
-import React, { useState } from 'react';
-import Link from 'next/link';
-import Image from 'next/image';
-import FooterLocations from './LocationGrid';
+"use client";
+import React, { useState } from "react";
+import Link from "next/link";
+import Image from "next/image";
+import FooterLocations from "./LocationGrid";
 
 const Footer: React.FC = () => {
   const [isChecked, setIsChecked] = useState(false);
   return (
     <footer className="bg-black py-16 w-full">
       <div className="flex justify-between w-[82%] mx-auto">
-
-      <div className="w-[100%] m-auto lg:hidden">
+        <div className="w-[100%] m-auto lg:hidden">
           {/* Title */}
           <h3 className="text-white text-xl font-bold mb-4">
             GET IN <span className="text-[#E45D25]">TOUCH</span>
@@ -26,7 +25,7 @@ const Footer: React.FC = () => {
               className="w-full p-3 rounded-lg border border-white bg-transparent text-white mr-2 focus:outline-none"
             />
             <button
-              className={`p-3 border border-[#E45D25] text-[#E45D25] rounded-lg ${isChecked ? 'cursor-pointer' : 'cursor-not-allowed opacity-50'}`}
+              className={`p-3 border border-[#E45D25] text-[#E45D25] rounded-lg ${isChecked ? "cursor-pointer" : "cursor-not-allowed opacity-50"}`}
               disabled={!isChecked}
             >
               Subscribe
@@ -41,26 +40,37 @@ const Footer: React.FC = () => {
               onChange={(e) => setIsChecked(e.target.checked)}
             />
             <p className="text-white text-sm">
-              By subscribing I accept <Link href="/terms"><span className="underline">terms & conditions</span></Link>.
+              By subscribing I accept{" "}
+              <Link href="/terms">
+                <span className="underline">terms & conditions</span>
+              </Link>
+              .
             </p>
           </div>
 
           {/* Grid Section */}
           {/* <div className="grid grid-cols-1 gap-4 mb-8"> */}
-            {/* <div className="bg-gray-700 p-4 text-center">Item 1</div>
+          {/* <div className="bg-gray-700 p-4 text-center">Item 1</div>
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-gray-700 p-4 text-center">Item 2</div>
               <div className="bg-gray-700 p-4 text-center">Item 3</div>
             </div> */}
-            <FooterLocations />
+          <FooterLocations />
           {/* </div> */}
 
           {/* Social Media Icons */}
           <div className="flex items-center justify-center">
-            <p className="text-white text-lg mr-4">FOLLOW US <span className='text-[#E45D25]'>ON:</span></p>
+            <p className="text-white text-lg mr-4">
+              FOLLOW US <span className="text-[#E45D25]">ON:</span>
+            </p>
             <Link href="https://www.instagram.com" target="_blank">
               <div className="mr-4 min-w-6">
-                <Image src="/instagram.svg" alt="Instagram" width={24} height={24} />
+                <Image
+                  src="/instagram.svg"
+                  alt="Instagram"
+                  width={24}
+                  height={24}
+                />
               </div>
             </Link>
             <Link href="https://www.facebook.com" target="_blank">
@@ -70,7 +80,12 @@ const Footer: React.FC = () => {
             </Link>
             <Link href="https://www.linkedin.com" target="_blank">
               <div className="mr-4 min-w-6">
-                <Image src="/linkedin.svg" alt="LinkedIn" width={24} height={24} />
+                <Image
+                  src="/linkedin.svg"
+                  alt="LinkedIn"
+                  width={24}
+                  height={24}
+                />
               </div>
             </Link>
             <Link href="https://twitter.com" target="_blank">
@@ -86,15 +101,63 @@ const Footer: React.FC = () => {
           <div className="grid grid-cols-3 gap-8">
             {/* Column 1 - QUICK LINKS */}
             <div>
-              <h3 className="text-white font-bold mb-4">QUICK <span className='text-[#E45D25]'>LINKS</span></h3>
+              <h3 className="text-white font-bold mb-4">
+                QUICK <span className="text-[#E45D25]">LINKS</span>
+              </h3>
               <ul className="space-y-6">
-                <li><Link href="/" className="text-white text-base font-normal">Home</Link></li>
-                <li><Link href="/industries" className="text-white text-base font-normal">Industries</Link></li>
-                <li><Link href="/company" className="text-white text-base font-normal">Company</Link></li>
-                <li><Link href="/career" className="text-white text-base font-normal">Careers</Link></li>
-                <li><Link href="/case-studies" className="text-white text-base font-normal">Case Studies</Link></li>
-                <li><Link href="/terms" className="text-white text-base font-normal">Terms & Conditions</Link></li>
-                <li><Link href="/privacy-policy" className="text-white text-base font-normal">Privacy Policy</Link></li>
+                <li>
+                  <Link href="/" className="text-white text-base font-normal">
+                    Home
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/industries"
+                    className="text-white text-base font-normal"
+                  >
+                    Industries
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/company"
+                    className="text-white text-base font-normal"
+                  >
+                    Company
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/career"
+                    className="text-white text-base font-normal"
+                  >
+                    Careers
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/case-studies"
+                    className="text-white text-base font-normal"
+                  >
+                    Case Studies
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/terms"
+                    className="text-white text-base font-normal"
+                  >
+                    Terms & Conditions
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/privacy-policy"
+                    className="text-white text-base font-normal"
+                  >
+                    Privacy Policy
+                  </Link>
+                </li>
               </ul>
             </div>
 
@@ -102,16 +165,86 @@ const Footer: React.FC = () => {
             <div>
               <h3 className="text-[#E45D25] font-bold mb-4">SERVICES</h3>
               <ul className="space-y-6">
-                <li><Link href="/staff-augmentation" className="text-white text-base font-normal">Staff Augmentation</Link></li>
-                <li><Link href="/dedicated-teams" className="text-white text-base font-normal">Dedicated Teams</Link></li>
-                <li><Link href="/software-outsourcing" className="text-white text-base font-normal">Software Outsourcing</Link></li>
-                <li><Link href="/ai-ml" className="text-white text-base font-normal">AI/ML Development</Link></li>
-                <li><Link href="/ai-vr" className="text-white text-base font-normal">AR/VR Development</Link></li>
-                <li><Link href="/data-science" className="text-white text-base font-normal">Data Science</Link></li>
-                <li><Link href="/web-development" className="text-white text-base font-normal">Web Development</Link></li>
-                <li><Link href="/app-development" className="text-white text-base font-normal">App Development</Link></li>
-                <li><Link href="/e-commerce-development" className="text-white text-base font-normal">E-Commerce Development</Link></li>
-                <li><Link href="/digital-marketing" className="text-white text-base font-normal">Digital Marketing</Link></li>
+                <li>
+                  <Link
+                    href="/staff-augmentation"
+                    className="text-white text-base font-normal"
+                  >
+                    Staff Augmentation
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/dedicated-teams"
+                    className="text-white text-base font-normal"
+                  >
+                    Dedicated Teams
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/software-outsourcing"
+                    className="text-white text-base font-normal"
+                  >
+                    Software Outsourcing
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/ai-ml"
+                    className="text-white text-base font-normal"
+                  >
+                    AI/ML Development
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/ai-vr"
+                    className="text-white text-base font-normal"
+                  >
+                    AR/VR Development
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/data-science"
+                    className="text-white text-base font-normal"
+                  >
+                    Data Science
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/web-development"
+                    className="text-white text-base font-normal"
+                  >
+                    Web Development
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/app-development"
+                    className="text-white text-base font-normal"
+                  >
+                    App Development
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/e-commerce-development"
+                    className="text-white text-base font-normal"
+                  >
+                    E-Commerce Development
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/digital-marketing"
+                    className="text-white text-base font-normal"
+                  >
+                    Digital Marketing
+                  </Link>
+                </li>
               </ul>
             </div>
 
@@ -119,21 +252,43 @@ const Footer: React.FC = () => {
             <div>
               <h3 className="text-[#E45D25] font-bold mb-4">PRODUCTS</h3>
               <ul className="space-y-6">
-              <li><Link href="/saas-products" className="text-white text-base font-normal">SAAS Products</Link></li>
-                <li><Link href="/products" className="text-white text-base font-normal">Product List</Link></li>
-                <li><Link href="/insights" className="text-white text-base font-normal">Insights</Link></li>
+                <li>
+                  <Link
+                    href="/saas-products"
+                    className="text-white text-base font-normal"
+                  >
+                    SAAS Products
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/products"
+                    className="text-white text-base font-normal"
+                  >
+                    Product List
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/insights"
+                    className="text-white text-base font-normal"
+                  >
+                    Insights
+                  </Link>
+                </li>
               </ul>
             </div>
           </div>
 
           {/* Footer Bottom Text */}
           <p className="text-white text-sm font-normal mt-12">
-            © 2023-24 AiToXr. All Rights Reserved. | Do not sell my personal data.
+            © 2023-24 AiToXr. All Rights Reserved. | Do not sell my personal
+            data.
           </p>
         </div>
 
         {/* Right Section */}
-        {/* Right Section */} 
+        {/* Right Section */}
         <div className="w-[40%] pl-8 hidden lg:block">
           {/* Title */}
           <h3 className="text-white text-xl font-bold mb-4">
@@ -148,7 +303,7 @@ const Footer: React.FC = () => {
               className="w-full p-3 rounded-lg border border-white bg-transparent text-white mr-2 focus:outline-none"
             />
             <button
-              className={`p-3 border border-[#E45D25] text-[#E45D25] rounded-lg ${isChecked ? 'cursor-pointer' : 'cursor-not-allowed opacity-50'}`}
+              className={`p-3 border border-[#E45D25] text-[#E45D25] rounded-lg ${isChecked ? "cursor-pointer" : "cursor-not-allowed opacity-50"}`}
               disabled={!isChecked}
             >
               Subscribe
@@ -163,26 +318,37 @@ const Footer: React.FC = () => {
               onChange={(e) => setIsChecked(e.target.checked)}
             />
             <p className="text-white text-sm">
-              By subscribing I accept <Link href="/terms"><span className="underline">terms & conditions</span></Link>.
+              By subscribing I accept{" "}
+              <Link href="/terms">
+                <span className="underline">terms & conditions</span>
+              </Link>
+              .
             </p>
           </div>
 
           {/* Grid Section */}
           {/* <div className="grid grid-cols-1 gap-4 mb-8"> */}
-            {/* <div className="bg-gray-700 p-4 text-center">Item 1</div>
+          {/* <div className="bg-gray-700 p-4 text-center">Item 1</div>
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-gray-700 p-4 text-center">Item 2</div>
               <div className="bg-gray-700 p-4 text-center">Item 3</div>
             </div> */}
-            <FooterLocations />
+          <FooterLocations />
           {/* </div> */}
 
           {/* Social Media Icons */}
           <div className="flex items-center">
-            <p className="text-white text-lg mr-4">FOLLOW US <span className='text-[#E45D25]'>ON:</span></p>
+            <p className="text-white text-lg mr-4">
+              FOLLOW US <span className="text-[#E45D25]">ON:</span>
+            </p>
             <Link href="https://www.instagram.com" target="_blank">
               <div className="mr-4">
-                <Image src="/instagram.svg" alt="Instagram" width={24} height={24} />
+                <Image
+                  src="/instagram.svg"
+                  alt="Instagram"
+                  width={24}
+                  height={24}
+                />
               </div>
             </Link>
             <Link href="https://www.facebook.com" target="_blank">
@@ -192,7 +358,12 @@ const Footer: React.FC = () => {
             </Link>
             <Link href="https://www.linkedin.com" target="_blank">
               <div className="mr-4">
-                <Image src="/linkedin.svg" alt="LinkedIn" width={24} height={24} />
+                <Image
+                  src="/linkedin.svg"
+                  alt="LinkedIn"
+                  width={24}
+                  height={24}
+                />
               </div>
             </Link>
             <Link href="https://twitter.com" target="_blank">
@@ -205,59 +376,188 @@ const Footer: React.FC = () => {
       </div>
 
       <div className="w-[80%] lg:hidden m-auto mt-6">
-          <div className="grid grid-cols-2 gap-8">
-            {/* Column 1 - QUICK LINKS */}
-            <div>
-              <h3 className="text-white font-bold mb-4">QUICK <span className='text-[#E45D25]'>LINKS</span></h3>
-              <ul className="space-y-6">
-                <li><Link href="/" className="text-white text-base font-normal">Home</Link></li>
-                <li><Link href="/industries" className="text-white text-base font-normal">Industries</Link></li>
-                <li><Link href="/company" className="text-white text-base font-normal">Company</Link></li>
-                <li><Link href="/career" className="text-white text-base font-normal">Careers</Link></li>
-                <li><Link href="/case-studies" className="text-white text-base font-normal">Case Studies</Link></li>
-                <li><Link href="/terms" className="text-white text-base font-normal">Terms & Conditions</Link></li>
-                <li><Link href="/privacy-policy" className="text-white text-base font-normal">Privacy Policy</Link></li>
-              </ul>
-            </div>
-
-           
-
-            {/* Column 3 - PRODUCTS */}
-            <div>
-              <h3 className="text-[#E45D25] font-bold mb-4">PRODUCTS</h3>
-              <ul className="space-y-6">
-                <li><Link href="/saas-products" className="text-white text-base font-normal">SAAS Products</Link></li>
-                <li><Link href="/products" className="text-white text-base font-normal">Product List</Link></li>
-                <li><Link href="/insights" className="text-white text-base font-normal">Insights</Link></li>
-              </ul>
-            </div>
+        <div className="grid grid-cols-2 gap-8">
+          {/* Column 1 - QUICK LINKS */}
+          <div>
+            <h3 className="text-white font-bold mb-4">
+              QUICK <span className="text-[#E45D25]">LINKS</span>
+            </h3>
+            <ul className="space-y-6">
+              <li>
+                <Link href="/" className="text-white text-base font-normal">
+                  Home
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/industries"
+                  className="text-white text-base font-normal"
+                >
+                  Industries
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/company"
+                  className="text-white text-base font-normal"
+                >
+                  Company
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/career"
+                  className="text-white text-base font-normal"
+                >
+                  Careers
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/case-studies"
+                  className="text-white text-base font-normal"
+                >
+                  Case Studies
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/terms"
+                  className="text-white text-base font-normal"
+                >
+                  Terms & Conditions
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/privacy-policy"
+                  className="text-white text-base font-normal"
+                >
+                  Privacy Policy
+                </Link>
+              </li>
+            </ul>
           </div>
+
+          {/* Column 3 - PRODUCTS */}
+          <div>
+            <h3 className="text-[#E45D25] font-bold mb-4">PRODUCTS</h3>
+            <ul className="space-y-6">
+              <li>
+                <Link
+                  href="/saas-products"
+                  className="text-white text-base font-normal"
+                >
+                  SAAS Products
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/products"
+                  className="text-white text-base font-normal"
+                >
+                  Product List
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/insights"
+                  className="text-white text-base font-normal"
+                >
+                  Insights
+                </Link>
+              </li>
+            </ul>
           </div>
+        </div>
+      </div>
 
+      {/* Column 2 - SERVICES */}
+      <div className="w-[80%] m-auto lg:hidden">
+        <h3 className="text-[#E45D25] font-bold mb-4 mt-8">SERVICES</h3>
+        <ul className="space-y-6">
+          <li>
+            <Link
+              href="/staff-augmentation"
+              className="text-white text-base font-normal"
+            >
+              Staff Augmentation
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/dedicated-teams"
+              className="text-white text-base font-normal"
+            >
+              Dedicated Teams
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/software-outsourcing"
+              className="text-white text-base font-normal"
+            >
+              Software Outsourcing
+            </Link>
+          </li>
+          <li>
+            <Link href="/ai-ml" className="text-white text-base font-normal">
+              AI/ML Development
+            </Link>
+          </li>
+          <li>
+            <Link href="/ai-vr" className="text-white text-base font-normal">
+              AR/VR Development
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/data-science"
+              className="text-white text-base font-normal"
+            >
+              Data Science
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/web-development"
+              className="text-white text-base font-normal"
+            >
+              Web Development
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/app-development"
+              className="text-white text-base font-normal"
+            >
+              App Development
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/e-commerce-development"
+              className="text-white text-base font-normal"
+            >
+              E-Commerce Development
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/digital-marketing"
+              className="text-white text-base font-normal"
+            >
+              Digital Marketing
+            </Link>
+          </li>
+        </ul>
+      </div>
 
-          {/* Column 2 - SERVICES */}
-          <div className='w-[80%] m-auto lg:hidden'>
-              <h3 className="text-[#E45D25] font-bold mb-4 mt-8">SERVICES</h3>
-              <ul className="space-y-6">
-                <li><Link href="/staff-augmentation" className="text-white text-base font-normal">Staff Augmentation</Link></li>
-                <li><Link href="/dedicated-teams" className="text-white text-base font-normal">Dedicated Teams</Link></li>
-                <li><Link href="/software-outsourcing" className="text-white text-base font-normal">Software Outsourcing</Link></li>
-                <li><Link href="/ai-ml" className="text-white text-base font-normal">AI/ML Development</Link></li>
-                <li><Link href="/ai-vr" className="text-white text-base font-normal">AR/VR Development</Link></li>
-                <li><Link href="/data-science" className="text-white text-base font-normal">Data Science</Link></li>
-                <li><Link href="/web-development" className="text-white text-base font-normal">Web Development</Link></li>
-                <li><Link href="/app-development" className="text-white text-base font-normal">App Development</Link></li>
-                <li><Link href="/e-commerce-development" className="text-white text-base font-normal">E-Commerce Development</Link></li>
-                <li><Link href="/digital-marketing" className="text-white text-base font-normal">Digital Marketing</Link></li>
-              </ul>
-            </div>
-
-            <p className="text-white text-center w-[65%] m-auto text-sm font-normal mt-12 lg:hidden">
-            © 2023-24 AiToXr. All Rights Reserved. Do not sell my personal data.
-          </p>
+      <p className="text-white text-center w-[65%] m-auto text-sm font-normal mt-12 lg:hidden">
+        © 2023-24 AiToXr. All Rights Reserved. Do not sell my personal data.
+      </p>
     </footer>
   );
 };
 
 export default Footer;
-

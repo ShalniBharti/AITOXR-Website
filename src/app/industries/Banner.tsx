@@ -87,19 +87,18 @@
 
 // export default Banner;
 
+"use client";
 
-'use client';
-
-import React, { useEffect, useState } from 'react';
-import Image from 'next/image';
-import Button from '../components /Button'; // Assuming you already have your custom Button component
-import { AiOutlineClose } from 'react-icons/ai';
+import React, { useEffect, useState } from "react";
+import Image from "next/image";
+import Button from "../components /Button"; // Assuming you already have your custom Button component
+import { AiOutlineClose } from "react-icons/ai";
 
 const Banner: React.FC<{ onClose: () => void }> = ({ onClose }) => {
   const [isVisible, setIsVisible] = useState(true); // Set the initial state to true
 
   const handleButtonClick = () => {
-    console.log('Button clicked');
+    console.log("Button clicked");
   };
 
   useEffect(() => {
@@ -118,7 +117,7 @@ const Banner: React.FC<{ onClose: () => void }> = ({ onClose }) => {
 
   return (
     <section
-      className=' lg:fixed left-0 lg:h-[48vh] py-4 right-0 bottom-0 bg-gradient-to-r from-gr-start to-gr-end transition-transform duration-700 ease-in-out mb-48 lg:mb-0'
+      className=" lg:fixed left-0 lg:h-[48vh] py-4 right-0 bottom-0 bg-gradient-to-r from-gr-start to-gr-end transition-transform duration-700 ease-in-out mb-48 lg:mb-0"
       style={{ zIndex: 1000 }}
     >
       {/* Close Icon */}
@@ -126,7 +125,7 @@ const Banner: React.FC<{ onClose: () => void }> = ({ onClose }) => {
         className="absolute right-[15px] mt-[15px] cursor-pointer text-white"
         onClick={handleCloseBanner}
       >
-        <AiOutlineClose size={24} style={{ alignItems: 'flex-end' }} />
+        <AiOutlineClose size={24} style={{ alignItems: "flex-end" }} />
       </div>
       <div className="w-[82%] flex flex-col lg:flex-row items-center justify-between m-auto">
         {/* Image */}
@@ -156,10 +155,10 @@ const Banner: React.FC<{ onClose: () => void }> = ({ onClose }) => {
           {/* Button */}
           <div className="text-left">
             <Button
-              variant={'white'}
+              variant={"white"}
               label="Let's Connect"
               onClick={handleButtonClick}
-              style={{ color: 'white', borderColor: 'white' }}
+              style={{ color: "white", borderColor: "white" }}
             />
           </div>
         </div>

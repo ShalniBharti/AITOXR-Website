@@ -1,6 +1,6 @@
-'use client';
+"use client";
 
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
 interface InsightsMenuProps {
   items: { id: number; title: string }[]; // List of menu items with id and title
@@ -28,8 +28,8 @@ const InsightsMenu: React.FC<InsightsMenuProps> = ({
             key={item.id}
             className={`cursor-pointer px-5 py-4 border-b-2 border-gray-300 ${
               selectedId === item.id
-                ? 'bg-[#F3F3F3] text-[#1E1E1E] font-medium border-none'
-                : 'bg-transparent text-[#9A9A9A]'
+                ? "bg-[#F3F3F3] text-[#1E1E1E] font-medium border-none"
+                : "bg-transparent text-[#9A9A9A]"
             } font-normal text-[18px] leading-[14px]`}
             style={{ fontWeight: 400 }}
             onClick={() => handleClick(item.id)}

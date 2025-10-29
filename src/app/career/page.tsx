@@ -1,7 +1,7 @@
-"use client"
+"use client";
 
-import React from 'react';
-import CareerHeroSection from './hero-section';
+import React from "react";
+import CareerHeroSection from "./hero-section";
 
 const Career = () => {
   const jobs = [

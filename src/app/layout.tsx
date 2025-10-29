@@ -37,13 +37,12 @@ export default function RootLayout({
       <body
         className={`${poppins.variable} ${geistSans.variable} ${geistMono.variable} antialiased`}
         style={{
-          fontFamily:
-            'var(--font-poppins), sans-serif', // Ensuring Poppins is the primary font
+          fontFamily: "var(--font-poppins), sans-serif", // Ensuring Poppins is the primary font
         }}
       >
-         <Header />
-         <main>{children}</main>
-          <Footer />
+        <Header />
+        <main>{children}</main>
+        <Footer />
       </body>
     </html>
   );

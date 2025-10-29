@@ -1,7 +1,7 @@
-'use client';
+"use client";
 
-import React from 'react';
-import Image from 'next/image';
+import React from "react";
+import Image from "next/image";
 
 type BenefitProps = {
   title: string;
@@ -24,7 +24,10 @@ const Benefit: React.FC<BenefitProps> = ({ title, highlight, items = [] }) => {
 
       {/* Grid Layout */}
       <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8 m-auto w-[82%] ">
-        {(items.length > 0 ? items : Array(3).fill({ imageSrc: '', imageAlt: '' })).map((item, index) => (
+        {(items.length > 0
+          ? items
+          : Array(3).fill({ imageSrc: "", imageAlt: "" })
+        ).map((item, index) => (
           <div
             key={index}
             className="flex items-center justify-center border-[1px] border-[#E45D25] rounded-lg p-8 h-[320px] w-[320px] mx-auto"

@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import FAQ from '../components /FAQ';
+import React, { useState } from "react";
+import FAQ from "../components /FAQ";
 
 interface FaqItem {
   question: React.ReactNode; // Allow question to be a ReactNode to embed links or custom styles
@@ -14,10 +14,13 @@ interface FaqSectionProps {
 const FaqSection: React.FC<FaqSectionProps> = ({ faqItems, customStyles }) => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const handleToggle = (index: number) => {
-    setOpenIndex(prevIndex => (prevIndex === index ? null : index));
+    setOpenIndex((prevIndex) => (prevIndex === index ? null : index));
   };
   return (
-    <section className="w-[100%] py-8 lg:py-16 bg-white m-auto" style={customStyles}>
+    <section
+      className="w-[100%] py-8 lg:py-16 bg-white m-auto"
+      style={customStyles}
+    >
       <div className="w-[82%] mx-auto">
         {/* Section Title */}
         <h2 className="text-center text-[#1E1E1E] font-bold text-3xl sm:text-3xl md:text-4xl lg:text-5xl mb-8 sm:mb-10 md:mb-12 lg:mb-16">
@@ -26,8 +29,13 @@ const FaqSection: React.FC<FaqSectionProps> = ({ faqItems, customStyles }) => {
 
         {/* Render each FAQ item dynamically */}
         {faqItems.map((faq, index) => (
-          <FAQ key={index} question={faq.question} answer={faq.answer} isOpen={openIndex === index}
-          onToggle={() => handleToggle(index)} />
+          <FAQ
+            key={index}
+            question={faq.question}
+            answer={faq.answer}
+            isOpen={openIndex === index}
+            onToggle={() => handleToggle(index)}
+          />
         ))}
       </div>
     </section>

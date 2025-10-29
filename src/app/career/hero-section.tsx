@@ -1,9 +1,9 @@
-"use client"
+"use client";
 
-import React from 'react';
-import Image from 'next/image';
-import JobCard from './jobCard';
-import ContactSection from './contact';
+import React from "react";
+import Image from "next/image";
+import JobCard from "./jobCard";
+import ContactSection from "./contact";
 
 type Job = {
   id: number;

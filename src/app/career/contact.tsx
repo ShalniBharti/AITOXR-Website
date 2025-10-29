@@ -1,7 +1,7 @@
-"use client"
+"use client";
 
-import React from 'react';
-import Image from 'next/image';
+import React from "react";
+import Image from "next/image";
 
 type ContactSectionProps = {
   email?: string;
@@ -23,10 +23,10 @@ const ContactSection: React.FC<ContactSectionProps> = ({
         <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8 lg:gap-12 text-white">
           {/* Email */}
           <div className="flex items-center gap-3">
-            <Image 
-              src="/email.svg" 
-              alt="Email" 
-              width={18} 
+            <Image
+              src="/email.svg"
+              alt="Email"
+              width={18}
               height={18}
               className="w-4 h-4 md:w-4 md:h-4 flex-shrink-0"
             />
@@ -35,10 +35,10 @@ const ContactSection: React.FC<ContactSectionProps> = ({
 
           {/* Phone */}
           <div className="flex items-center gap-3">
-            <Image 
-              src="/phone.svg" 
-              alt="Phone" 
-              width={18} 
+            <Image
+              src="/phone.svg"
+              alt="Phone"
+              width={18}
               height={18}
               className="w-4 h-4 md:w-4 md:h-4 flex-shrink-0"
             />

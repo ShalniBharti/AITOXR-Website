@@ -1,8 +1,8 @@
-'use client'; // Ensure this is a Client Component
+"use client"; // Ensure this is a Client Component
 
-import React from 'react';
-import Image from 'next/image';
-import { motion } from 'framer-motion';
+import React from "react";
+import Image from "next/image";
+import { motion } from "framer-motion";
 
 type CardProps = {
   imageSrc: string;
@@ -13,15 +13,24 @@ type CardProps = {
   disableHover?: boolean;
 };
 
-const Card: React.FC<CardProps> = ({ imageSrc, label, description, bgImage, isActive, disableHover }) => {
+const Card: React.FC<CardProps> = ({
+  imageSrc,
+  label,
+  description,
+  bgImage,
+  isActive,
+  disableHover,
+}) => {
   // Define animation variants
   const containerVariants = {
-    initial: { y: 0, boxShadow: '0px 0px 0px rgba(0, 0, 0, 0)' },
+    initial: { y: 0, boxShadow: "0px 0px 0px rgba(0, 0, 0, 0)" },
     hover: {
       y: disableHover ? 0 : -10, // Slide up by 10px
-      boxShadow: disableHover ? '0px 0px 0px rgba(0, 0, 0, 0)' : '0px 10px 20px rgba(0, 0, 0, 0.2)', // Disable shadow if hover is disabled
+      boxShadow: disableHover
+        ? "0px 0px 0px rgba(0, 0, 0, 0)"
+        : "0px 10px 20px rgba(0, 0, 0, 0.2)", // Disable shadow if hover is disabled
       transition: {
-        type: 'spring',
+        type: "spring",
         stiffness: 300,
         damping: 20,
       },
@@ -43,8 +52,8 @@ const Card: React.FC<CardProps> = ({ imageSrc, label, description, bgImage, isAc
       className="relative w-[31%] h-[28.125rem] min-w-[340px] rounded-[1.875rem] overflow-hidden cursor-pointer"
       variants={containerVariants}
       initial="initial"
-      animate={isActive ? 'hover' : 'initial'}
-      whileHover={disableHover ? '' : 'hover'} 
+      animate={isActive ? "hover" : "initial"}
+      whileHover={disableHover ? "" : "hover"}
     >
       {/* Front Side */}
       <motion.div
@@ -58,7 +67,9 @@ const Card: React.FC<CardProps> = ({ imageSrc, label, description, bgImage, isAc
           height={164}
           className="w-[10.25rem] h-[10.25rem] object-cover"
         />
-        <h3 className="text-white text-center text-[1.875rem] font-bold mt-4">{label}</h3>
+        <h3 className="text-white text-center text-[1.875rem] font-bold mt-4">
+          {label}
+        </h3>
       </motion.div>
 
       {/* Back Side */}
@@ -73,15 +84,18 @@ const Card: React.FC<CardProps> = ({ imageSrc, label, description, bgImage, isAc
         <div
           className="absolute inset-0 backdrop-blur-sm bg-black bg-opacity-30 z-10"
           style={{
-            borderRadius: '1.875rem',
-            background: 'linear-gradient(180deg, rgba(0, 0, 0, 0.15) 0%, #000000 100%)',
+            borderRadius: "1.875rem",
+            background:
+              "linear-gradient(180deg, rgba(0, 0, 0, 0.15) 0%, #000000 100%)",
           }}
         ></div>
 
         {/* Content on Back Side */}
         <div className="relative z-20 text-white text-center">
           <h3 className="text-[1.875rem] font-bold">{label}</h3>
-          <p className="text-justify text-base font-normal mt-4">{description}</p>
+          <p className="text-justify text-base font-normal mt-4">
+            {description}
+          </p>
         </div>
       </motion.div>
     </motion.div>

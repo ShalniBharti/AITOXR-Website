@@ -52,28 +52,28 @@ const Slider = () => {
           zIndex: 20,
         }}
       > */}
-        <div
-          style={{
-            position: "absolute",
-            left: 0,
-            top: 0,
-            width: "25%",
-            height: "100%",
-            // background: "linear-gradient(to right, black, transparent)",
-            filter: "blur(3px)",
-          }}
-        ></div>
-        <div
-          style={{
-            position: "absolute",
-            right: 0,
-            top: 0,
-            width: "25%",
-            height: "100%",
-            // background: "linear-gradient(to left, black, transparent)",
-            filter: "blur(3px)",
-          }}
-        ></div>
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          top: 0,
+          width: "25%",
+          height: "100%",
+          // background: "linear-gradient(to right, black, transparent)",
+          filter: "blur(3px)",
+        }}
+      ></div>
+      <div
+        style={{
+          position: "absolute",
+          right: 0,
+          top: 0,
+          width: "25%",
+          height: "100%",
+          // background: "linear-gradient(to left, black, transparent)",
+          filter: "blur(3px)",
+        }}
+      ></div>
       {/* </div> */}
 
       <motion.div
@@ -108,13 +108,13 @@ const Slider = () => {
             >
               <div
                 style={{
-                  backgroundColor: "white", 
-                  padding: "0px 10px 0px 10px", 
+                  backgroundColor: "white",
+                  padding: "0px 10px 0px 10px",
                   borderRadius: "6px",
-                  display: "flex", 
+                  display: "flex",
                   justifyContent: "center",
                   alignItems: "center",
-                  width: "100%", 
+                  width: "100%",
                   height: "80%",
                   minHeight: "42px",
                   minWidth: "70px", // Set min width so it doesn't shrink
