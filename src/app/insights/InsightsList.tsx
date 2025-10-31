@@ -1,7 +1,6 @@
 import React from "react";
 import InsightsItems from "../components /InsightsItem";
 
-// Array of random titles and descriptions
 const insightsData = [
   {
     title: "Apple Launches New AI Features for iPhone",
@@ -109,9 +108,7 @@ export default function InsightsList() {
   const handleItemClick = () => {
     alert("Item clicked!");
   };
-
-  // We calculate the height for 12 items
-  const itemHeight = 8; // Assuming each item is 8rem high
+  const itemHeight = 8;
   const maxItemsBeforeScroll = 12;
   const maxHeight = `${itemHeight * maxItemsBeforeScroll}rem`;
 
@@ -121,11 +118,10 @@ export default function InsightsList() {
       style={{
         maxHeight: maxHeight,
         overflowY:
-          insightsData.length > maxItemsBeforeScroll ? "auto" : "hidden", // Enable scroll if more than 12 items
+          insightsData.length > maxItemsBeforeScroll ? "auto" : "hidden",
         scrollbarWidth: "none",
       }}
     >
-      {/* Render InsightsItems */}
       {insightsData.map((insight, index) => (
         <InsightsItems
           key={index}

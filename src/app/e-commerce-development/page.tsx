@@ -36,7 +36,7 @@ const EcommerceDevelopment: React.FC = () => {
   const aboutItems = [
     {
       id: 1,
-      title: "What is E-commerce Development?",
+      title: "E-commerce Development?",
       content: "Details about our history",
     },
     {

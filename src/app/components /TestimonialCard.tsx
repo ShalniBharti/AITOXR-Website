@@ -1,11 +1,11 @@
-import React from "react";
-import Image from "next/image"; // Import next/image to handle SVGs efficiently
+import type React from "react";
+import Image from "next/image";
 
 type TestimonialCardProps = {
   personName: string;
   designation: string;
   location: string;
-  rating: number; // Rating is between 0 and 5
+  rating: number;
   testimonial: string;
 };
 
@@ -16,73 +16,58 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
   rating,
   testimonial,
 }) => {
-  // Render stars based on the rating (no empty stars)
   const renderStars = () => {
     const stars = [];
     for (let i = 0; i < rating; i++) {
       stars.push(
-        <Image
-          key={i}
-          src="/star1.svg" // Use your custom star SVG
-          alt="star"
-          width={20}
-          height={20}
-          className="text-yellow-500"
-        />,
+        <Image key={i} src="/star1.svg" alt="star" width={20} height={20} />,
       );
     }
     return stars;
   };
 
   return (
-    <div className="relative bg-white shadow-lg rounded-[40px] p-8 w-[86%] h-[20.11975rem] m-auto">
-      <div className="flex justify-between h-full items-start px-14">
-        {/* Left Section */}
-        <div className="flex-1 pr-8">
+    <div className="relative bg-white shadow-lg rounded-3xl md:rounded-[40px] p-6 md:p-8 w-full max-w-4xl">
+      <div className="flex flex-col md:flex-row justify-between gap-6 md:gap-8">
+        {/* Left Section - User Info */}
+        <div className="flex-1">
           <div>
-            <h3 className="text-[#000] text-left text-[1.875rem] font-bold">
+            <h3 className="text-[#000] text-left text-xl md:text-[1.875rem] font-bold">
               {personName}
             </h3>
-            <p className="text-[#000] text-left text-[1.25rem] font-normal">
+            <p className="text-[#000] text-left text-base md:text-[1.25rem] font-normal">
               {designation}
             </p>
             <div className="flex items-center mt-2">
-              {/* Use custom location SVG */}
               <Image
                 src="/location.svg"
                 alt="Location icon"
                 width={18}
                 height={18}
-                className="mr-2"
+                className="mr-2 flex-shrink-0"
               />
-              <p className="text-[#000] text-left text-[1.25rem] font-normal">
+              <p className="text-[#E45D25] text-left text-base md:text-[1.25rem] font-normal">
                 {location}
               </p>
             </div>
           </div>
 
           {/* Rating Section */}
-          <div className="flex-col mt-6">
-            <div className="flex-col justify-between items-center">
-              <div className="text-[#000] font-bold text-[1.25rem]">
-                Rating: ({rating}/5.0)
-              </div>
+          <div className="mt-4 md:mt-6">
+            <div className="text-[#000] font-bold text-base md:text-[1.25rem]">
+              Rating: ({rating}/5.0)
             </div>
-            <div className="flex mt-2">{renderStars()}</div>{" "}
-            {/* Stars positioned below rating */}
+            <div className="flex gap-1 mt-2">{renderStars()}</div>
           </div>
         </div>
 
-        {/* Right Section */}
-        <div className="flex-1 pl-8">
-          <p className="text-[#000] text-justify text-[1.25rem] font-normal">
+        {/* Right Section - Testimonial Text */}
+        <div className="flex-1">
+          <p className="text-[#000] text-justify text-sm md:text-[1.25rem] font-normal leading-relaxed">
             {testimonial}
           </p>
         </div>
       </div>
-
-      {/* Bottom Triangle */}
-      {/* <div className="absolute bottom-[-10px] left-[50%] translate-x-[-50%] w-0 h-0 border-l-[10px] border-l-transparent border-r-[10px] border-r-transparent border-t-[10px] border-t-white"></div> */}
     </div>
   );
 };

@@ -23,9 +23,7 @@ const InsightsPage = () => {
 
   return (
     <div className="min-h-screen">
-      {/* Hero Section with reduced height */}
       <div className="relative h-[60vh] lg:h-[70vh] overflow-hidden -mt-[75px]">
-        {/* Background Image */}
         <Image
           src="/insights-hero.jpg"
           alt="Background Image"
@@ -33,10 +31,6 @@ const InsightsPage = () => {
           className="object-cover"
           priority
         />
-
-        {/* Dark Overlay for better text readability */}
-        {/* <div className="absolute inset-0 bg-black bg-opacity-40"></div> */}
-
         {/* Text Overlay */}
         <div className="absolute inset-0 flex flex-col justify-center items-center text-center px-6">
           {/* Main Heading */}
@@ -45,17 +39,20 @@ const InsightsPage = () => {
           </h1>
 
           {/* Subtext */}
-          <p className="text-white text-xl sm:text-2xl italic font-light">
+          <p className="text-white text-xl sm:text-2xl italic font-light mb-8">
             Which updates your tech knowledge
           </p>
+
+          {/* Search Bar positioned in hero section */}
+          <div className="w-full max-w-2xl mt-4">
+            <SearchBar placeholder="Search Insights..." />
+          </div>
         </div>
       </div>
 
       {/* Content Section */}
       <div className="container mx-auto px-6 lg:px-8">
-        <SearchBar placeholder="Search Insights..." />
-
-        <h2 className="text-3xl lg:text-4xl mt-8 lg:mt-12 text-center font-bold">
+        <h2 className="text-[#1E1E1E] text-3xl lg:text-4xl mt-8 lg:mt-12 text-center font-bold">
           LATEST <span className="text-[#E45D25]">INSIGHTS</span>
         </h2>
 

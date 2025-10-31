@@ -41,14 +41,14 @@ const WhyChooseUs = forwardRef<HTMLElement, WhyChooseUsProps>(
     return (
       <section ref={ref} className="py-8 lg:py-16 bg-[#F3F3F3] w-full">
         {/* Title */}
-        <h2 className="text-center font-bold text-3xl sm:text-3xl md:text-4xl lg:text-5xl mb-8 sm:mb-10 md:mb-12 lg:mb-16">
+        <h2 className="text-center text-[#1E1E1E] font-bold text-3xl sm:text-3xl md:text-4xl lg:text-5xl mb-8 sm:mb-10 md:mb-12 lg:mb-16">
           {title.split(highlightedTitlePart)[0]}
           <span className="text-[#E45D25]"> {highlightedTitlePart} </span>
           {title.split(highlightedTitlePart)[1]}
         </h2>
 
         {/* Description */}
-        <p className="text-center text-base sm:text-lg md:text-xl lg:text-[1.125rem] font-normal mx-auto w-[82%] mb-12">
+        <p className="text-center text-[#1E1E1E] text-base sm:text-lg md:text-xl lg:text-[1.125rem] font-normal mx-auto w-[82%] mb-12">
           {description}
         </p>
 
@@ -66,7 +66,7 @@ const WhyChooseUs = forwardRef<HTMLElement, WhyChooseUsProps>(
                 />
               </div>
               {/* Label */}
-              <h3 className="text-center text-[14px] sm:text-[1rem] md:text-[1.25rem] lg:text-[1.5rem] font-medium mt-4">
+              <h3 className="text-center text-[#1E1E1E] text-[14px] sm:text-[1rem] md:text-[1.25rem] lg:text-[1.5rem] font-medium mt-4">
                 {item.label}
               </h3>
             </div>

@@ -4,7 +4,6 @@ import React, { useState } from "react";
 import Image from "next/image";
 import Dropdown from "./Dropdown";
 import Banner from "./Banner";
-// import { useRouter } from 'next/navigation';
 
 type HeroSectionProps = {
   backgroundImage?: string;
@@ -24,10 +23,6 @@ const HeroSection: React.FC<HeroSectionProps> = ({
   heroSectionTextLine3,
   onIndustrySelect,
 }) => {
-  // const router = useRouter();
-  // const handleClick = (route: string) => {
-  //   router.push(route); // Navigate programmatically to the route
-  // };
   const [isBannerVisible, setIsBannerVisible] = useState(true);
   const [selectedIndustry, setSelectedIndustry] = useState<string | null>(null);
 
@@ -62,11 +57,11 @@ const HeroSection: React.FC<HeroSectionProps> = ({
 
   const handleSelect = (item: string) => {
     setSelectedIndustry(item);
-    onIndustrySelect(item); // Pass selected industry to parent component
+    onIndustrySelect(item);
   };
 
   const handleCloseBanner = () => {
-    setIsBannerVisible(false); // Hide the banner when the dropdown opens
+    setIsBannerVisible(false);
   };
 
   return (
@@ -82,7 +77,6 @@ const HeroSection: React.FC<HeroSectionProps> = ({
             priority
             sizes="100vw"
           />
-          {/* <div className="absolute inset-0 lg:gradient-l-r gradient-t-b clip-ellipse"></div> */}
           <div className="absolute inset-0 bg-gradient-to-b from-black to-transparent backdrop-blur-[3px]"></div>
         </div>
       </div>
@@ -115,8 +109,6 @@ const HeroSection: React.FC<HeroSectionProps> = ({
 
       {/* Text Content for larger screens */}
       <div className="hidden lg:flex absolute top-[6rem] flex-col items-center justify-center w-full">
-        {/* Paragraph 1 - Hidden on <1024px */}
-
         {/* Heading - Hidden on <1024px */}
         <h1 className="hidden lg:block text-center text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-7xl 2xl:text-8xl font-bold text-white capitalize lg:w-[100%]">
           <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#E45D25] to-[#F7931E]">

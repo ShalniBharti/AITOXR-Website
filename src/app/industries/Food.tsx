@@ -1,5 +1,6 @@
 import Banner from "../products/Banner";
 import Contact from "../sections/Contact";
+import Benefit from "./Benefits";
 import Provide from "./Provide";
 import Title from "./Title";
 import Why from "./Why";
@@ -14,34 +15,34 @@ const whyChooseUsItems = [
 
 const items = [
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Online Ordering & Delivery",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Launch food delivery platforms with menu management, real-time order tracking, payment integration, driver dispatch, and customer feedback systems for seamless experiences.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Restaurant Management Software",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Streamline restaurant operations with POS systems, table reservations, inventory control, staff scheduling, kitchen display systems, and sales analytics.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Recipe & Menu Planning",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Optimize menus with cost analysis, nutritional information, seasonal ingredient suggestions, recipe scaling, and allergen tracking for informed menu decisions.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Cloud Kitchen Solutions",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Manage multiple virtual brands with unified ordering, kitchen workflow optimization, multi-channel delivery integration, and brand-specific menu customization.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Customer Loyalty Programs",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Build customer retention with points-based rewards, exclusive offers, birthday promotions, referral programs, and personalized marketing campaigns.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Food Safety & Compliance",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Ensure food safety standards with temperature monitoring, expiry tracking, health inspection checklists, staff training modules, and automated compliance reporting.",
   },
 ];
 
@@ -52,11 +53,12 @@ const Food = () => {
         imageSrc="/food.jpg"
         imageAlt="food Team"
         title="Food and Restaurants"
-        description="Our healthcare solutions serve organizations worldwide, empowering them to become data-driven, streamline workflows, automate billing, maintain data hygiene, and create omnichannel platforms. We tackle the challenges of managing databases in a rapidly evolving market, with a focus on affordability and effectiveness."
+        description="Our food and restaurant solutions help culinary businesses thrive with technology that enhances customer experience, optimizes kitchen operations, and drives online ordering growth. We deliver comprehensive platforms for restaurants, cloud kitchens, and food delivery services."
       />
 
       <Why items={whyChooseUsItems} />
       <Provide title="What We Provide ?" highlight="Provide" items={items} />
+      <Benefit title="Who Get Benefits ?" highlight="Benefits" />
       <Banner />
       <Contact />
     </section>

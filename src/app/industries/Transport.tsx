@@ -1,5 +1,6 @@
 import Banner from "../products/Banner";
 import Contact from "../sections/Contact";
+import Benefit from "./Benefits";
 import Provide from "./Provide";
 import Title from "./Title";
 import Why from "./Why";
@@ -14,34 +15,34 @@ const whyChooseUsItems = [
 
 const items = [
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Fleet Management Systems",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Monitor and manage vehicle fleets with GPS tracking, fuel consumption analytics, maintenance scheduling, driver behavior monitoring, and route optimization for cost efficiency.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Warehouse Management Solutions",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Optimize warehouse operations with inventory tracking, automated picking systems, barcode scanning, space utilization analytics, and integrated shipping coordination.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Last-Mile Delivery Optimization",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Enhance delivery efficiency with AI-powered route planning, real-time traffic updates, proof of delivery, and customer communication for improved satisfaction.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Shipment Tracking Platforms",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Provide end-to-end visibility with real-time shipment tracking, automated status updates, predictive delivery times, and multi-carrier integration.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Supply Chain Analytics",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Gain insights into supply chain performance with demand forecasting, bottleneck identification, carrier performance metrics, and cost analysis dashboards.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Transportation Marketplace",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Connect shippers with carriers through digital freight platforms featuring automated bidding, load matching, documentation management, and payment processing.",
   },
 ];
 
@@ -52,11 +53,12 @@ const Transport = () => {
         imageSrc="/transport.jpg"
         imageAlt="transport Team"
         title="Transport & Logistics"
-        description="Our healthcare solutions serve organizations worldwide, empowering them to become data-driven, streamline workflows, automate billing, maintain data hygiene, and create omnichannel platforms. We tackle the challenges of managing databases in a rapidly evolving market, with a focus on affordability and effectiveness."
+        description="Our transport and logistics solutions optimize supply chain operations with advanced technology that improves visibility, reduces costs, and enhances delivery performance. We help logistics companies navigate complex operations with intelligent automation and real-time insights."
       />
 
       <Why items={whyChooseUsItems} />
       <Provide title="What We Provide ?" highlight="Provide" items={items} />
+      <Benefit title="Who Get Benefits ?" highlight="Benefits" />
       <Banner />
       <Contact />
     </section>

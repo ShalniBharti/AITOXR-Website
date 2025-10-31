@@ -1,5 +1,6 @@
 import Banner from "../products/Banner";
 import Contact from "../sections/Contact";
+import Benefit from "./Benefits";
 import Provide from "./Provide";
 import Title from "./Title";
 import Why from "./Why";
@@ -14,34 +15,34 @@ const whyChooseUsItems = [
 
 const items = [
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Learning Management Systems",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Deploy comprehensive LMS platforms with course management, assessment tools, progress tracking, and collaborative features that enhance the learning experience.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "AI-Powered Personalized Learning",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Implement adaptive learning technologies that customize content delivery based on student performance, learning styles, and pace for improved outcomes.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Virtual Classroom Solutions",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Enable seamless remote education with interactive video conferencing, digital whiteboards, breakout rooms, and real-time collaboration tools.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Student Information Systems",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Centralize student data management including enrollment, attendance, grades, communication, and reporting for streamlined administrative operations.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Educational Content Platforms",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Create engaging digital content libraries with multimedia resources, interactive lessons, quizzes, and gamification elements that boost student engagement.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Campus Management Solutions",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Integrate facility scheduling, library management, hostel administration, transportation, and fee collection into one unified system for operational efficiency.",
   },
 ];
 
@@ -52,11 +53,12 @@ const Education = () => {
         imageSrc="/education.jpg"
         imageAlt="Education Team"
         title="Education"
-        description="Our healthcare solutions serve organizations worldwide, empowering them to become data-driven, streamline workflows, automate billing, maintain data hygiene, and create omnichannel platforms. We tackle the challenges of managing databases in a rapidly evolving market, with a focus on affordability and effectiveness."
+        description="Our education solutions transform learning institutions with innovative technology that enhances student engagement, streamlines administration, and enables personalized learning. We empower schools, universities, and training centers to thrive in the digital education era."
       />
 
       <Why items={whyChooseUsItems} />
       <Provide title="What We Provide ?" highlight="Provide" items={items} />
+      <Benefit title="Who Get Benefits ?" highlight="Benefits" />
       <Banner />
       <Contact />
     </section>

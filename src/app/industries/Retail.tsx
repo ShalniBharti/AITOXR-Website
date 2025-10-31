@@ -1,5 +1,6 @@
 import Banner from "../products/Banner";
 import Contact from "../sections/Contact";
+import Benefit from "./Benefits";
 import Provide from "./Provide";
 import Title from "./Title";
 import Why from "./Why";
@@ -14,34 +15,34 @@ const whyChooseUsItems = [
 
 const items = [
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Omnichannel E-Commerce Platforms",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Build unified shopping experiences across web, mobile, and social channels with seamless cart synchronization, personalized recommendations, and integrated inventory management.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "AI-Powered Product Recommendations",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Increase sales with machine learning algorithms that analyze customer behavior, preferences, and purchase history to deliver personalized product suggestions.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Inventory Management Systems",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Optimize stock levels with real-time tracking, automated reordering, demand forecasting, and multi-location warehouse management for reduced costs.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Customer Loyalty Programs",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Boost retention with customizable rewards systems, points tracking, exclusive offers, gamification, and analytics that drive repeat purchases.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Visual Search & AR Try-On",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Enhance product discovery with image-based search, augmented reality fitting rooms, and virtual product visualization that reduce return rates.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Retail Analytics Dashboard",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Gain actionable insights with comprehensive analytics covering sales trends, customer demographics, conversion rates, and marketing campaign performance.",
   },
 ];
 
@@ -52,11 +53,12 @@ const Retail = () => {
         imageSrc="/retail.jpg"
         imageAlt="E-Commerce & Retail Team"
         title="E-Commerce & Retail"
-        description="Our healthcare solutions serve organizations worldwide, empowering them to become data-driven, streamline workflows, automate billing, maintain data hygiene, and create omnichannel platforms. We tackle the challenges of managing databases in a rapidly evolving market, with a focus on affordability and effectiveness."
+        description="Our e-commerce and retail solutions empower businesses to thrive in the digital marketplace with innovative technology that enhances customer experience, optimizes operations, and drives sales growth. We deliver scalable platforms for omnichannel retail success."
       />
 
       <Why items={whyChooseUsItems} />
       <Provide title="What We Provide ?" highlight="Provide" items={items} />
+      <Benefit title="Who Get Benefits ?" highlight="Benefits" />
       <Banner />
       <Contact />
     </section>

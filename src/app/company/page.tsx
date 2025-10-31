@@ -7,7 +7,7 @@ import HeroSection from "./HeroSection";
 
 const Products: React.FC = () => {
   const heroSectionProps = {
-    backgroundImage: "/company.jpg", // Provide the path to the background image
+    backgroundImage: "/company.jpg",
     heroSectionTextLine1: "OUR",
     heroSectionTextLine3: "COMPANY",
     paragraphText2:
@@ -25,7 +25,6 @@ const Products: React.FC = () => {
       <WeAreRemote />
       <Deliver />
       <Banner />
-
       <Contact />
     </>
   );

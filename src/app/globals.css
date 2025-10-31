@@ -29,7 +29,7 @@ body {
       clip-path: ellipse(65% 50% at 50% 33%);
     }
     .translate-lower {
-      transform: translateY(20%); /* Adjust this value as needed */
+      transform: translateY(20%);
     }
   }
   @media (max-width: 1024px) {
@@ -54,11 +54,11 @@ body {
 }
 
 .bg-position-0 {
-  background-position: 0% 50%; /* Default position */
-  transition: background-position 0.5s ease-in-out; /* Smooth transition */
+  background-position: 0% 50%;
+  transition: background-position 0.5s ease-in-out;
 }
 
 .bg-position-100 {
-  background-position: 100% 50%; /* Move the background from left to right */
-  transition: background-position 0.5s ease-in-out; /* Smooth transition */
+  background-position: 100% 50%;
+  transition: background-position 0.5s ease-in-out;
 }

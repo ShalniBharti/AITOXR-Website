@@ -1,5 +1,6 @@
 import Banner from "../products/Banner";
 import Contact from "../sections/Contact";
+import Benefit from "./Benefits";
 import Provide from "./Provide";
 import Title from "./Title";
 import Why from "./Why";
@@ -14,34 +15,34 @@ const whyChooseUsItems = [
 
 const items = [
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Travel Booking Platforms",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Develop comprehensive booking systems for flights, hotels, and packages with real-time availability, dynamic pricing, and multi-currency support for global travelers.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Itinerary Planning Tools",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Create personalized travel itineraries with AI recommendations, interactive maps, activity suggestions, and collaborative planning features for memorable trips.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Hotel Management Systems",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Streamline property operations with reservation management, housekeeping coordination, guest services, revenue optimization, and channel distribution integration.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Travel Mobile Applications",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Build feature-rich travel apps with offline maps, real-time notifications, boarding passes, expense tracking, and local recommendations for on-the-go convenience.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Tour Operator Solutions",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Manage tours efficiently with booking calendars, customer databases, payment processing, guide assignments, and automated confirmation emails.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Travel Analytics & Insights",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Leverage data analytics to understand booking patterns, customer preferences, seasonal trends, and pricing optimization for increased profitability.",
   },
 ];
 
@@ -51,12 +52,13 @@ const Travel = () => {
       <Title
         imageSrc="/travel.jpg"
         imageAlt="travel Team"
-        title="Travel and Toursim"
-        description="Our healthcare solutions serve organizations worldwide, empowering them to become data-driven, streamline workflows, automate billing, maintain data hygiene, and create omnichannel platforms. We tackle the challenges of managing databases in a rapidly evolving market, with a focus on affordability and effectiveness."
+        title="Travel and Tourism"
+        description="Our travel and tourism solutions help businesses deliver exceptional experiences with innovative technology that simplifies booking, enhances customer engagement, and optimizes operations. We empower travel companies to adapt to changing traveler expectations in the digital age."
       />
 
       <Why items={whyChooseUsItems} />
       <Provide title="What We Provide ?" highlight="Provide" items={items} />
+      <Benefit title="Who Get Benefits ?" highlight="Benefits" />
       <Banner />
       <Contact />
     </section>

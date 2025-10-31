@@ -1,11 +1,11 @@
-"use client"; // You can remove this if the page doesn't require client-side rendering
+"use client";
 
 import React, { useRef } from "react";
 import HeroSection from "../components /HeroSection";
 import AboutSection from "../components /AboutSection";
 import Industry from "../sections/Industry";
 import FaqSection from "../sections/FaqSection";
-// import Testimonials from '../sections/Testimonials';
+import Testimonials from "../sections/Testimonials";
 import Awards from "../sections/Awards";
 import Contact from "../sections/Contact";
 import BlogPost from "../sections/BlogPost";
@@ -23,11 +23,9 @@ const AiML: React.FC = () => {
   const IndustrySectionRef = useRef<HTMLElement>(null);
 
   const heroSectionProps = {
-    backgroundImage: "/ai-hero.jpg", // Provide the path to the background image
-    paragraphText1: "Create. Collaborate. Develop.", // Primary text
+    backgroundImage: "/ai-hero.jpg",
+    paragraphText1: "Create. Collaborate. Develop.",
     heroSectionTextLine1: "AI/ML Development",
-    // heroSectionTextLine2: 'With Cutting Edge Technology',
-    // heroSectionTextLine3: 'Innovate and Grow',
     paragraphText2:
       "Join hands with AiToXr to accelerate your digital transformation journey.",
     buttonLabel: "Schedule a Call",
@@ -35,7 +33,6 @@ const AiML: React.FC = () => {
     onButtonClick: () => alert("Button clicked!"),
   };
 
-  // About section data
   const aboutItems = [
     {
       id: 1,
@@ -241,22 +238,16 @@ const AiML: React.FC = () => {
 
       <ExpertWork ref={ExpertWorkSectionRef} />
 
-      {/* Industries we serve */}
       <Industry />
 
-      {/* Client Testimonials */}
-      {/* <Testimonials/> */}
+      <Testimonials />
 
-      {/* FAQs */}
       <FaqSection faqItems={faqItems} />
 
-      {/* Awards and recognition */}
       <Awards />
 
-      {/* Contant Us */}
       <Contact />
 
-      {/* Blog Post */}
       <BlogPost />
     </>
   );

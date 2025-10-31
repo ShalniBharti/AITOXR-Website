@@ -36,13 +36,13 @@ const ExpertWork = forwardRef<HTMLElement>((_, ref) => {
   return (
     <section ref={ref} className="py-8 lg:py-16 w-full">
       {/* Title */}
-      <h2 className="text-center font-bold text-3xl sm:text-3xl md:text-4xl lg:text-5xl mb-8 sm:mb-10 md:mb-12 lg:mb-16">
+      <h2 className="text-center text-[#1E1E1E] font-bold text-3xl sm:text-3xl md:text-4xl lg:text-5xl mb-8 sm:mb-10 md:mb-12 lg:mb-16">
         {title.split(highlightedTitlePart)[0]}
         <span className="text-[#E45D25]">{highlightedTitlePart}</span>
       </h2>
 
       {/* Description */}
-      <p className="text-center text-base sm:text-lg md:text-xl lg:text-[1.125rem] font-normal leading-[167%] mx-auto w-[82%] mb-12">
+      <p className="text-center text-[#1E1E1E] text-base sm:text-lg md:text-xl lg:text-[1.125rem] font-normal leading-[167%] mx-auto w-[82%] mb-12">
         {description}
       </p>
       <AnimatedImageGrid

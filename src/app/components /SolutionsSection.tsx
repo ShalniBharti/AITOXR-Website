@@ -51,7 +51,7 @@ const SolutionsSection = forwardRef<HTMLElement, SolutionsSectionProps>(
         className={`lg:py-16 py-8 m-auto bg-[#F3F3F3] w-full ${className}`}
       >
         {/* Section Heading */}
-        <h2 className="text-center font-bold text-3xl sm:text-3xl md:text-4xl lg:text-5xl mb-8 sm:mb-10 md:mb-12 lg:mb-16">
+        <h2 className="text-center text-[#1E1E1E] font-bold text-3xl sm:text-3xl md:text-4xl lg:text-5xl mb-8 sm:mb-10 md:mb-12 lg:mb-16">
           {sectionTitle.split(highlightedTitlePart)[0]}
           <span className="text-[#E45D25]"> {highlightedTitlePart} </span>
           {sectionTitle.split(highlightedTitlePart)[1]}

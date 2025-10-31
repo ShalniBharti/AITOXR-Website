@@ -16,7 +16,7 @@ const SearchBar: React.FC<SearchBarProps> = ({
 }) => {
   return (
     <div
-      className="flex items-center relative left-[67.5%] top-[1rem]"
+      className="flex items-center relative left-[97.5%] top-[-15rem]"
       style={{
         width: "24rem",
         ...containerStyle, // Apply custom container style here

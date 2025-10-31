@@ -1,4 +1,4 @@
-"use client"; // You can remove this if the page doesn't require client-side rendering
+"use client";
 
 import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
@@ -6,7 +6,7 @@ import HeroSection from "../components /HeroSection";
 import AboutSection from "../components /AboutSection";
 import Industry from "../sections/Industry";
 import FaqSection from "../sections/FaqSection";
-// import Testimonials from '../sections/Testimonials';
+import Testimonials from "../sections/Testimonials";
 import Awards from "../sections/Awards";
 import Contact from "../sections/Contact";
 import BlogPost from "../sections/BlogPost";
@@ -21,14 +21,14 @@ const DedicatedTeams: React.FC = () => {
   const WhatWeProvideSectionRef = useRef<HTMLElement>(null);
   const whyAugmentSectionRef = useRef<HTMLElement>(null);
   const ExpertWorkSectionRef = useRef<HTMLElement>(null);
-  // const TestimonialsSectionRef = useRef<HTMLElement>(null);
+  const TestimonialsSectionRef = useRef<HTMLElement>(null);
   const IndustrySectionRef = useRef<HTMLElement>(null);
   const ContactSectionRef = useRef<HTMLElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
 
   const heroSectionProps = {
-    backgroundImage: "/staff-hero.jpg", // Provide the path to the background image
-    paragraphText1: "Create. Collaborate. Develop.", // Primary text
+    backgroundImage: "/staff-hero.jpg",
+    paragraphText1: "Create. Collaborate. Develop.",
     heroSectionTextLine1: "Transform Your Business",
     heroSectionTextLine2: "With Cutting Edge Technology",
     heroSectionTextLine3: "Innovate and Grow",
@@ -39,7 +39,6 @@ const DedicatedTeams: React.FC = () => {
     onButtonClick: () => alert("Button clicked!"),
   };
 
-  // About section data
   const aboutItems = [
     {
       id: 1,
@@ -159,12 +158,11 @@ Ultimately, leveraging a dedicated team allows businesses to focus on core compe
   const description = `AItoXR’s Dedicated Teams services offer businesses the opportunity to quickly access top-tier technical talent without the overhead of full-time employment.
    We deliver highly skilled professionals who seamlessly integrate into your existing teams, bringing expertise in cutting-edge technologies and methodologies to support your project goals.`;
 
-  // Ensure the first card is rendered initially and auto-slide every 4 seconds
   useEffect(() => {
     const interval = setInterval(() => {
       setActiveIndex((prevIndex) => (prevIndex + 1) % visibleProjects.length);
     }, 4000);
-    return () => clearInterval(interval); // Cleanup on component unmount
+    return () => clearInterval(interval);
   }, [visibleProjects.length]);
 
   return (
@@ -183,12 +181,13 @@ Ultimately, leveraging a dedicated team allows businesses to focus on core compe
         className="bg-[#F3F3F3] py-8 lg:py-16 m-auto w-full"
       >
         {/* Title */}
-        <h2 className="text-center font-bold text-3xl sm:text-3xl md:text-4xl lg:text-[3rem] mb-4">
-          Benefits of Staff <span className="text-[#E45D25]">Augmentation</span>
+        <h2 className="text-center text-[#1E1E1E] font-bold text-3xl sm:text-3xl md:text-4xl lg:text-[3rem] mb-4">
+          Benefits of Embedded Software Development{" "}
+          <span className="text-[#E45D25]">Teams</span>
         </h2>
 
         {/* Paragraph */}
-        <p className="text-center text-base sm:text-lg md:text-xl lg:text-[1.125rem] w-[82%] m-auto mb-8">
+        <p className="text-center text-[#1E1E1E] text-base sm:text-lg md:text-xl lg:text-[1.125rem] w-[82%] m-auto mb-8">
           Dedicated teams consist of professionals who are exclusively aligned
           with your project, ensuring deep understanding and expertise tailored
           to your specific business needs.
@@ -199,7 +198,7 @@ Ultimately, leveraging a dedicated team allows businesses to focus on core compe
           {/* Benefit 1 */}
           <div className="min-w-[178px] h-[140px] border-[2px] border-[#E45D25] rounded-[20px] flex flex-col items-center justify-center p-4">
             <Image src="/badge.svg" alt="badge icon" height={69} width={69} />
-            <h3 className="text-center text-[14px] font-medium mt-4">
+            <h3 className="text-center text-[#1E1E1E] text-[14px] font-medium mt-4">
               Focused Expertise
             </h3>
           </div>
@@ -207,7 +206,7 @@ Ultimately, leveraging a dedicated team allows businesses to focus on core compe
           {/* Benefit 2 */}
           <div className="min-w-[178px] h-[140px] border-[2px] border-[#E45D25] rounded-[20px] flex flex-col items-center justify-center p-4">
             <Image src="/chatting.svg" alt="chat icon" height={69} width={69} />
-            <h3 className="text-center text-[14px] font-medium mt-4">
+            <h3 className="text-center text-[#1E1E1E] text-[14px] font-medium mt-4">
               Scalability and Flexibility
             </h3>
           </div>
@@ -220,7 +219,7 @@ Ultimately, leveraging a dedicated team allows businesses to focus on core compe
               height={57}
               width={57}
             />
-            <h3 className="text-center text-[14px] font-medium mt-4">
+            <h3 className="text-center text-[#1E1E1E] text-[14px] font-medium mt-4">
               Seamless Collaboration
             </h3>
           </div>
@@ -228,7 +227,7 @@ Ultimately, leveraging a dedicated team allows businesses to focus on core compe
           {/* Benefit 4 */}
           <div className="min-w-[178px] h-[140px] border-[2px] border-[#E45D25] rounded-[20px] flex flex-col items-center justify-center p-4">
             <Image src="/heart.svg" alt="heart icon" height={62} width={62} />
-            <h3 className="text-center text-[14px] font-medium mt-4">
+            <h3 className="text-center text-[#1E1E1E] text-[14px] font-medium mt-4">
               Long-term Commitment
             </h3>
           </div>
@@ -240,14 +239,14 @@ Ultimately, leveraging a dedicated team allows businesses to focus on core compe
         className="py-8 lg:py-16 w-full m-auto"
       >
         {/* Heading */}
-        <h2 className="text-center font-bold text-3xl sm:text-3xl md:text-4xl lg:text-5xl leading-[145%] mb-8">
+        <h2 className="text-center text-[#1E1E1E] font-bold text-3xl sm:text-3xl md:text-4xl lg:text-5xl leading-[145%] mb-8">
           {title.split(highlightedTitlePart)[0]}
           <span className="text-[#E45D25]"> {highlightedTitlePart} </span>
           {title.split(highlightedTitlePart)[1]}
         </h2>
 
         {/* Description */}
-        <p className="text-center text-base sm:text-lg md:text-xl lg:text-[1.125rem] font-normal leading-[167%] mx-auto w-[82%] mb-12">
+        <p className="text-center text-[#1E1E1E] text-base sm:text-lg md:text-xl lg:text-[1.125rem] font-normal leading-[167%] mx-auto w-[82%] mb-12">
           {description}
         </p>
 
@@ -303,22 +302,16 @@ Ultimately, leveraging a dedicated team allows businesses to focus on core compe
 
       <ExpertWork ref={ExpertWorkSectionRef} />
 
-      {/* Industries we serve */}
       <Industry ref={IndustrySectionRef} />
 
-      {/* Client Testimonials */}
-      {/* <Testimonials ref={TestimonialsSectionRef}/> */}
+      <Testimonials ref={TestimonialsSectionRef} />
 
-      {/* FAQs */}
       <FaqSection faqItems={faqItems} />
 
-      {/* Awards and recognition */}
       <Awards />
 
-      {/* Contant Us */}
       <Contact ref={ContactSectionRef} />
 
-      {/* Blog Post */}
       <BlogPost />
     </>
   );

@@ -2,7 +2,6 @@
 
 import React from "react";
 import Image from "next/image";
-// import { useRouter } from 'next/navigation';
 import Awards from "./Awards";
 import Slider from "./Slider";
 
@@ -23,11 +22,6 @@ const HeroSection: React.FC<HeroSectionProps> = ({
   heroSectionTextLine3,
   paragraphText2,
 }) => {
-  // const router = useRouter();
-  // const handleClick = (route: string) => {
-  //   router.push(route); // Navigate programmatically to the route
-  // };
-
   return (
     <section className="relative w-full lg:h-screen -mt-[75px] overflow-hidden ">
       {/* Background Image with Overlay */}
@@ -41,7 +35,6 @@ const HeroSection: React.FC<HeroSectionProps> = ({
             priority
             sizes="100vw"
           />
-          {/* <div className="absolute inset-0 lg:gradient-l-r gradient-t-b clip-ellipse"></div> */}
           <div className="absolute inset-0 bg-gradient-to-b from-black to-transparent backdrop-blur-[3px]"></div>
         </div>
       </div>
@@ -51,9 +44,6 @@ const HeroSection: React.FC<HeroSectionProps> = ({
           <div>
             {heroSectionTextLine1} {heroSectionTextLine3}
           </div>
-          {/* <div className="bg-clip-text text-transparent bg-gradient-to-r from-[#E45D25] to-[#F7931E]">
-            {heroSectionTextLine3}
-          </div> */}
         </div>
       </h1>
 
@@ -70,8 +60,6 @@ const HeroSection: React.FC<HeroSectionProps> = ({
 
       {/* Text Content for larger screens */}
       <div className="hidden lg:flex absolute top-[8rem] flex-col items-center justify-center w-full">
-        {/* Paragraph 1 - Hidden on <1024px */}
-
         {/* Heading - Hidden on <1024px */}
         <h1 className="hidden lg:block text-2xl sm:text-3xl md:text-4xl lg:text-6xl xl:text-7xl 2xl:text-8xl font-bold text-white capitalize lg:w-[100%] mb-6">
           <div className="flex justify-center items-center gap-4">

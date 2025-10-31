@@ -1,5 +1,6 @@
 import Banner from "../products/Banner";
 import Contact from "../sections/Contact";
+import Benefit from "./Benefits";
 import Provide from "./Provide";
 import Title from "./Title";
 import Why from "./Why";
@@ -14,34 +15,34 @@ const whyChooseUsItems = [
 
 const items = [
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Performance Analytics Platform",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Track athlete performance metrics in real-time with AI-powered analytics that identify patterns, predict injuries, and optimize training regimens for peak performance.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Fitness App Development",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Build engaging fitness applications with personalized workout plans, progress tracking, nutrition guidance, and social features that keep users motivated.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Sports Venue Management",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Streamline facility operations with integrated booking systems, equipment tracking, membership management, and automated scheduling for optimal resource utilization.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Fan Engagement Solutions",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Create immersive fan experiences through mobile apps, AR/VR features, live streaming, interactive content, and gamification that build loyal communities.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Wearable Technology Integration",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Connect with fitness trackers and smartwatches to collect biometric data, monitor health metrics, and provide actionable insights for improved wellness.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Sports E-Commerce Platforms",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Develop robust online stores for sports equipment and apparel with inventory management, payment processing, and personalized product recommendations.",
   },
 ];
 
@@ -52,11 +53,12 @@ const Sports = () => {
         imageSrc="/sports.jpg"
         imageAlt="Sports and Fitness"
         title="Sports and Fitness"
-        description="Our healthcare solutions serve organizations worldwide, empowering them to become data-driven, streamline workflows, automate billing, maintain data hygiene, and create omnichannel platforms. We tackle the challenges of managing databases in a rapidly evolving market, with a focus on affordability and effectiveness."
+        description="Our sports and fitness solutions empower athletes, trainers, and facilities to optimize performance, engage fans, and streamline operations. We deliver cutting-edge technology for performance tracking, training management, and community building in the dynamic sports industry."
       />
 
       <Why items={whyChooseUsItems} />
       <Provide title="What We Provide ?" highlight="Provide" items={items} />
+      <Benefit title="Who Get Benefits ?" highlight="Benefits" />
       <Banner />
       <Contact />
     </section>

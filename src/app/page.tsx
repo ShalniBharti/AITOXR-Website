@@ -12,7 +12,7 @@ import HowWeWork from "./sections/HowWeWork";
 import WhoWeHelp from "./sections/WhoWeHelp";
 import WeUse from "./sections/WeUse";
 import ServiceCard from "./sections/WhatWedo";
-// import Testimonials from './sections/Testimonials';
+import Testimonials from "./sections/Testimonials";
 import { useRouter } from "next/navigation";
 import Slider from "./components /Slider";
 
@@ -20,13 +20,12 @@ const heroSectionTextLine1 = "Accelerate Your Roadmap";
 const heroSectionTextLine2 = "With Our Vetted";
 const heroSectionTextLine3 = "Nearshore Tech Talent.";
 const paragraphText1 = "Create. Collaborate. Develop.";
-const paragraphText2 = `Unlocking Business Potential with Data-Driven Insights.
- Empowering Businesses to Innovate and Scale with Comprehensive AI-Driven Solutions`;
+const paragraphText2 = `Unlocking Business Potential with Data-Driven Insights. Empowering Businesses to Innovate and Scale with Comprehensive AI-Driven Solutions`;
 
 export default function HomePage() {
   const router = useRouter();
   const handleClick = (route: string) => {
-    router.push(route); // Navigate programmatically to the route
+    router.push(route);
   };
   const contactRef = useRef<HTMLElement | null>(null);
   const handleScrollToContact = () => {
@@ -68,7 +67,6 @@ export default function HomePage() {
           borderImageSlice: 1,
         }}
       >
-        {/* Background Image */}
         <div className="relative w-full h-[48vh] lg:h-full overflow-hidden">
           {/* Background Image */}
           <div className="absolute inset-0 lg:top-0 top-[6%] w-full h-full lg:clip-none clip-ellipse">
@@ -91,9 +89,8 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Text Content for larger screens */}
+        {/* Text Content for larger screens <1024px */}
         <div className="absolute top-0 flex flex-col items-start justify-center w-full px-6 sm:px-8 lg:px-20 lg:h-[90vh]">
-          {/* Paragraph 1 - Hidden on <1024px */}
           <p className="hidden lg:flex items-center text-white font-normal text-[18px] sm:text-[20px] lg:text-[24px] mb-4">
             {paragraphText1}
             <Image
@@ -107,7 +104,6 @@ export default function HomePage() {
             />
           </p>
 
-          {/* Heading - Hidden on <1024px */}
           <h1 className="hidden lg:block text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-white capitalize lg:w-[58rem] mb-6">
             <div>{heroSectionTextLine1}</div>
             <div>{heroSectionTextLine2}</div>
@@ -116,12 +112,10 @@ export default function HomePage() {
             </div>
           </h1>
 
-          {/* Paragraph 2 - Hidden on <1024px */}
           <p className="hidden lg:block text-white font-normal text-[18px] sm:text-[20px] lg:text-[20px] xl:text-[24px] mb-6 lg:w-[86%]  xl:w-[70%]">
             {paragraphText2}
           </p>
 
-          {/* Button - Hidden on <1024px */}
           <div className="hidden lg:block">
             <Button
               variant="default"
@@ -133,7 +127,6 @@ export default function HomePage() {
 
         {/* Text Content for all screens smaller than 1024px */}
         <div className="flex flex-col items-start justify-start w-full px-6 sm:px-8 lg:mt-0 lg:hidden mt-[8vh] relative bottom-[50px]">
-          {/* Paragraph 1 - Visible on <1024px */}
           <p className="flex items-center text-black font-normal text-[14px] sm:text-[16px] md:text-[18px] mb-4">
             {paragraphText1}
             <Image
@@ -146,7 +139,6 @@ export default function HomePage() {
             />
           </p>
 
-          {/* Heading - Visible on all smaller screens */}
           <h1 className="text-black text-lg sm:text-xl md:text-2xl font-bold capitalize mb-4">
             <div>{heroSectionTextLine1}</div>
             <div>{heroSectionTextLine2}</div>
@@ -155,12 +147,10 @@ export default function HomePage() {
             </div>
           </h1>
 
-          {/* Paragraph 2 - Visible on all smaller screens */}
           <p className="text-black font-normal text-[14px] sm:text-[16px] md:text-[18px] mb-4 w-[95%]">
             {paragraphText2}
           </p>
 
-          {/* Button - Visible on all smaller screens */}
           <div>
             <Button
               variant={"fill"}
@@ -170,7 +160,6 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Bottom Section */}
         <div className="lg:absolute relative py-2 lg:py-2 mt-4 lg:mt-0  lg:bottom-0 left-0 w-full h-[100px] bg-black bg-opacity-50 flex flex-col items-center justify-center lg:h-[22%] lg:flex lg:flex-col lg:justify-center lg:items-center">
           <h3 className="text-white text-center text-sm sm:text-base md:text-lg lg:text-xl">
             Our Brand Work for
@@ -195,7 +184,7 @@ export default function HomePage() {
       <Industry />
 
       {/* Client Testimonials */}
-      {/* <Testimonials/> */}
+      <Testimonials />
 
       {/* FAQs */}
       <FaqSection faqItems={faqItems} />
@@ -204,7 +193,6 @@ export default function HomePage() {
       <Awards />
 
       {/* Contant Us */}
-
       <Contact ref={contactRef} />
 
       {/* Blog Post */}

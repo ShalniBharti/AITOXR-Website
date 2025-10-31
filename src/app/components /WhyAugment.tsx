@@ -27,10 +27,10 @@ const WhyAugment = forwardRef<HTMLElement, object>((_, ref) => {
     {
       header: "Dedicated Software Development Team",
       data: [
-        <Image key="line1" src="/line.svg" alt="Line" width={24} height={24} />,
+        <Image key="line1" src="/tick.svg" alt="Tick" width={24} height={24} />,
         <Image key="line2" src="/line.svg" alt="Line" width={24} height={24} />,
-        <Image key="line3" src="/line.svg" alt="Line" width={24} height={24} />,
-        <Image key="line4" src="/line.svg" alt="Line" width={24} height={24} />,
+        <Image key="line3" src="/tick.svg" alt="Tick" width={24} height={24} />,
+        <Image key="line4" src="/tick.svg" alt="tick" width={24} height={24} />,
         <Image key="line5" src="/line.svg" alt="Line" width={24} height={24} />,
       ],
     },
@@ -39,21 +39,21 @@ const WhyAugment = forwardRef<HTMLElement, object>((_, ref) => {
       data: [
         <Image
           key="outsource1"
-          src="/line.svg"
-          alt="Line"
+          src="/tick.svg"
+          alt="Tick"
           width={24}
           height={24}
         />,
         <Image
           key="outsource2"
-          src="/line.svg"
+          src="/tick.svg"
           alt="Line"
           width={24}
           height={24}
         />,
         <Image
           key="outsource3"
-          src="/line.svg"
+          src="/tick.svg"
           alt="Line"
           width={24}
           height={24}
@@ -67,7 +67,7 @@ const WhyAugment = forwardRef<HTMLElement, object>((_, ref) => {
         />,
         <Image
           key="outsource5"
-          src="/line.svg"
+          src="/tick.svg"
           alt="Line"
           width={24}
           height={24}
@@ -82,15 +82,18 @@ const WhyAugment = forwardRef<HTMLElement, object>((_, ref) => {
     "Staff augmentation is the process of adding talent to your existing team through a third party. This could be anything from 10 engineers joining 10 different teams, to a single developer with niche expertise.";
 
   return (
-    <section ref={ref} className="py-8 lg:py-16 bg-[#F3F3F3] w-full">
+    <section
+      ref={ref}
+      className="py-8 lg:py-16 bg-[#F3F3F3] text-[#1E1E1E] w-full"
+    >
       {/* Title */}
-      <h2 className="text-center font-bold text-3xl sm:text-3xl md:text-4xl lg:text-5xl leading-[145%] mb-8">
+      <h2 className="text-center text-[#1E1E1E] font-bold text-3xl sm:text-3xl md:text-4xl lg:text-5xl leading-[145%] mb-8">
         {title.split(highlightedTitlePart)[0]}
         <span className="text-[#E45D25]">{highlightedTitlePart}</span>
       </h2>
 
       {/* Description */}
-      <p className="text-center text-base sm:text-lg md:text-xl lg:text-[1.125rem] font-normal leading-[167%] mx-auto w-[82%] mb-12">
+      <p className="text-center text-[#1E1E1E] text-base sm:text-lg md:text-xl lg:text-[1.125rem] font-normal leading-[167%] mx-auto w-[82%] mb-12">
         {description}
       </p>
 

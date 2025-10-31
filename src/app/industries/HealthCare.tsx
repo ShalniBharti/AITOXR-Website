@@ -17,32 +17,32 @@ const items = [
   {
     contentTitle: "Utilization Revenue Management",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Optimize revenue cycles through AI-driven utilization review that identifies leakages, reduces claim processing TAT, and ensures accurate billing compliance.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Patient Data Analytics",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Transform patient data into actionable insights with advanced analytics platforms that improve care quality, predict outcomes, and enhance operational efficiency.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "EHR Integration & Interoperability",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Seamlessly integrate Electronic Health Records across systems, ensuring data consistency, HIPAA compliance, and real-time access to critical patient information.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Telemedicine Solutions",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Enable remote patient care with secure, scalable telehealth platforms featuring appointment scheduling, video consultations, and prescription management.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Medical Imaging AI",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Leverage AI-powered diagnostic tools for radiology and pathology that enhance accuracy, reduce reading time, and support clinical decision-making.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Healthcare Workflow Automation",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Streamline administrative tasks, appointment scheduling, and claims processing through intelligent automation that reduces costs and improves patient satisfaction.",
   },
 ];
 
@@ -58,11 +58,7 @@ const Healthcare = () => {
 
       <Why items={whyChooseUsItems} />
       <Provide title="What We Provide ?" highlight="Provide" items={items} />
-      <Benefit
-        title="Who Get Benefits ?"
-        highlight="Benefits"
-        // No items provided to showcase the placeholder cards
-      />
+      <Benefit title="Who Get Benefits ?" highlight="Benefits" />
       <Banner />
       <Contact />
     </section>

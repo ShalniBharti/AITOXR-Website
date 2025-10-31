@@ -1,4 +1,4 @@
-"use client"; // You can remove this if the page doesn't require client-side rendering
+"use client";
 
 import React, { useRef } from "react";
 import HeroSection from "../components /HeroSection";
@@ -21,14 +21,11 @@ const AiML: React.FC = () => {
   const WhyChooseUsSectionRef = useRef<HTMLElement>(null);
   const ExpertWorkSectionRef = useRef<HTMLElement>(null);
   const ContactSectionRef = useRef<HTMLElement>(null);
-  // const IndustrySectionRef = useRef<HTMLElement>(null);
 
   const heroSectionProps = {
-    backgroundImage: "/app-hero.jpg", // Provide the path to the background image
-    paragraphText1: "Create. Collaborate. Develop.", // Primary text
+    backgroundImage: "/app-hero.jpg",
+    paragraphText1: "Create. Collaborate. Develop.",
     heroSectionTextLine1: "App Development",
-    // heroSectionTextLine2: 'With Cutting Edge Technology',
-    // heroSectionTextLine3: 'Innovate and Grow',
     paragraphText2:
       "Join hands with AiToXr to accelerate your digital transformation journey.",
     buttonLabel: "Schedule a Call",
@@ -36,7 +33,6 @@ const AiML: React.FC = () => {
     onButtonClick: () => alert("Button clicked!"),
   };
 
-  // About section data
   const aboutItems = [
     {
       id: 1,
@@ -246,22 +242,16 @@ As mobile usage continues to soar, businesses that invest in mobile app developm
 
       <ExpertWork ref={ExpertWorkSectionRef} />
 
-      {/* Industries we serve */}
       <Industry />
 
-      {/* Client Testimonials */}
       <Testimonials />
 
-      {/* FAQs */}
       <FaqSection faqItems={faqItems} />
 
-      {/* Awards and recognition */}
       <Awards />
 
-      {/* Contant Us */}
       <Contact ref={ContactSectionRef} />
 
-      {/* Blog Post */}
       <BlogPost />
     </>
   );

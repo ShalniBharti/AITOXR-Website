@@ -1,5 +1,6 @@
 import Banner from "../products/Banner";
 import Contact from "../sections/Contact";
+import Benefit from "./Benefits";
 import Provide from "./Provide";
 import Title from "./Title";
 import Why from "./Why";
@@ -14,34 +15,34 @@ const whyChooseUsItems = [
 
 const items = [
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Property Listing Platforms",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Create dynamic real estate marketplaces with advanced search filters, virtual tours, 3D walkthroughs, and AI-powered property recommendations for buyers and renters.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "CRM for Real Estate Agents",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Manage leads, clients, and properties efficiently with automated follow-ups, pipeline tracking, document management, and integrated communication tools.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Smart Property Management",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Streamline property operations with tenant portals, maintenance requests, rent collection, lease management, and automated reporting for landlords and managers.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Virtual Property Tours",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Offer immersive 360-degree virtual tours, AR visualization of unfurnished spaces, and interactive floor plans that attract remote buyers globally.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Investment Analytics Tools",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Provide data-driven insights on property values, ROI calculations, market trends, rental yields, and investment opportunities for informed decision-making.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Document Management Systems",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Digitize and secure property transactions with e-signatures, contract management, compliance tracking, and centralized document storage for seamless closings.",
   },
 ];
 
@@ -52,11 +53,12 @@ const Estate = () => {
         imageSrc="/estate.jpg"
         imageAlt="Real Estate Team"
         title="Real Estate"
-        description="Our healthcare solutions serve organizations worldwide, empowering them to become data-driven, streamline workflows, automate billing, maintain data hygiene, and create omnichannel platforms. We tackle the challenges of managing databases in a rapidly evolving market, with a focus on affordability and effectiveness."
+        description="Our real estate solutions revolutionize property management, sales, and investment with cutting-edge technology. We enable agents, developers, and property managers to enhance customer experiences, optimize operations, and make data-driven decisions in the competitive real estate market."
       />
 
       <Why items={whyChooseUsItems} />
       <Provide title="What We Provide ?" highlight="Provide" items={items} />
+      <Benefit title="Who Get Benefits ?" highlight="Benefits" />
       <Banner />
       <Contact />
     </section>

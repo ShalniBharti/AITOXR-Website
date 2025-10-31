@@ -22,51 +22,64 @@ const Products: React.FC = () => {
     imageSrc: "/insighthread.svg",
     title: "AltoInsights",
     description:
-      "Staff augmentation is the process of adding talent to your existing team through a third party.",
+      "Empower your investment decisions with AI-driven analytics and insights designed for smarter trading.",
     bulletPoints: [
       "AI Stock Analysis",
-      "AI Chatbot",
-      "Report for Investment",
+      "Real-time Market Insights",
+      "Automated Reports",
+      "Portfolio Optimization",
       "Stock Dashboard",
-      "Complete Insights",
-      "AI Suggestion",
+      "AI-based Investment Suggestions",
     ],
     buttonLabel: "View Product",
-    onButtonClick: () => {
-      console.log("Button clicked");
-    },
-    imageOnRight: false, // or true, depending on where you want the image to be
+    onButtonClick: () => console.log("Button clicked"),
+    imageOnRight: false,
   };
 
   const productCardProps2 = {
     imageSrc: "/insighthread.svg",
-    title: "InsighThread",
+    title: "InsightThread",
     description:
-      "Staff augmentation is the process of adding talent to your existing team through a third party.",
+      "An AI-driven platform for team collaboration, knowledge sharing, and productivity enhancement.",
     bulletPoints: [
-      "AI Stock Analysis",
-      "AI Chatbot",
-      "Report for Investment",
-      "Stock Dashboard",
-      "Complete Insights",
-      "AI Suggestion",
+      "AI Knowledge Graph",
+      "Smart Summaries",
+      "Topic Clustering",
+      "Collaborative Threads",
+      "Insight Dashboard",
+      "Context-Aware Recommendations",
     ],
     buttonLabel: "View Product",
-    onButtonClick: () => {
-      console.log("Button clicked");
-    },
+    onButtonClick: () => console.log("Button clicked"),
     imageOnRight: true,
     backgroundColor: "#F3F3F3",
+  };
+
+  const productCardProps3 = {
+    imageSrc: "/urcompanion.png",
+    title: "UrCompanion",
+    description:
+      "AI-powered support, expert guidance, peer connections, and wellness courses — all in one app for your mental health journey.",
+    bulletPoints: [
+      "24/7 AI Companion that truly understands you",
+      "Stream of UpliftFeed",
+      "Wellness Courses & Workshops",
+      "Peer-to-Peer Counselling",
+      "Expert Counselling Support",
+      "Gamified Immersive AR Therapies",
+    ],
+    buttonLabel: "View Product",
+    onButtonClick: () => console.log("Button clicked"),
+    imageOnRight: false,
   };
 
   return (
     <>
       <HeroSection {...heroSectionProps} />
-
       <ProductCard {...productCardProps1} />
       <ProductCard {...productCardProps2} />
+      <ProductCard {...productCardProps3} />
       <Banner />
-
       <Contact />
     </>
   );

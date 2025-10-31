@@ -1,5 +1,6 @@
 import Banner from "../products/Banner";
 import Contact from "../sections/Contact";
+import Benefit from "./Benefits";
 import Provide from "./Provide";
 import Title from "./Title";
 import Why from "./Why";
@@ -14,34 +15,34 @@ const whyChooseUsItems = [
 
 const items = [
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Mobile Device Management",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Secure and manage enterprise devices with centralized control, app distribution, remote wipe capabilities, compliance enforcement, and usage analytics across all platforms.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Enterprise App Development",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Build custom mobile solutions for field workforce, sales teams, and remote employees with offline capabilities, secure data sync, and seamless integration.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "BYOD Security Solutions",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Enable Bring Your Own Device policies with containerization, data encryption, secure access controls, and separation of personal and corporate data.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Mobile Workforce Management",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Optimize field operations with real-time location tracking, task assignment, time tracking, expense management, and communication tools for mobile teams.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Enterprise Collaboration Tools",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Facilitate team productivity with secure messaging, file sharing, video conferencing, project management, and document collaboration on mobile devices.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "IoT & Connected Devices",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Integrate IoT ecosystems with mobile apps for asset tracking, equipment monitoring, predictive maintenance, and real-time data visualization for enterprise operations.",
   },
 ];
 
@@ -52,11 +53,12 @@ const Enterprise = () => {
         imageSrc="/enterprise.jpg"
         imageAlt="enterprise Team"
         title="Enterprise Mobility"
-        description="Our healthcare solutions serve organizations worldwide, empowering them to become data-driven, streamline workflows, automate billing, maintain data hygiene, and create omnichannel platforms. We tackle the challenges of managing databases in a rapidly evolving market, with a focus on affordability and effectiveness."
+        description="Our enterprise mobility solutions empower organizations to embrace mobile-first strategies with secure, scalable platforms that enhance productivity, collaboration, and operational efficiency. We help businesses mobilize their workforce while maintaining enterprise-grade security and control."
       />
 
       <Why items={whyChooseUsItems} />
       <Provide title="What We Provide ?" highlight="Provide" items={items} />
+      <Benefit title="Who Get Benefits ?" highlight="Benefits" />
       <Banner />
       <Contact />
     </section>

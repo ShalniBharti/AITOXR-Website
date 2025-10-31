@@ -1,5 +1,6 @@
 import Banner from "../products/Banner";
 import Contact from "../sections/Contact";
+import Benefit from "./Benefits";
 import Provide from "./Provide";
 import Title from "./Title";
 import Why from "./Why";
@@ -14,34 +15,34 @@ const whyChooseUsItems = [
 
 const items = [
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Digital Banking Solutions",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Build secure, scalable mobile and web banking platforms with account management, fund transfers, bill payments, and investment tracking for modern customers.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Fraud Detection & Prevention",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Deploy AI-driven fraud detection systems that analyze transaction patterns in real-time, identify anomalies, and prevent unauthorized access with advanced security.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Payment Gateway Integration",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Integrate secure payment processing with multi-currency support, PCI compliance, tokenization, and seamless checkout experiences across all channels.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Wealth Management Platforms",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Provide comprehensive portfolio management tools with investment analytics, robo-advisory, risk assessment, and personalized financial planning capabilities.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Loan Processing Automation",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Streamline loan origination with automated credit scoring, document verification, approval workflows, and regulatory compliance for faster processing.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Regulatory Compliance Solutions",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Ensure adherence to financial regulations with automated KYC/AML processes, audit trails, reporting systems, and real-time compliance monitoring.",
   },
 ];
 
@@ -52,11 +53,12 @@ const Finance = () => {
         imageSrc="/finance.jpg"
         imageAlt="Finance and Banking Team"
         title="Finance and Banking"
-        description="Our healthcare solutions serve organizations worldwide, empowering them to become data-driven, streamline workflows, automate billing, maintain data hygiene, and create omnichannel platforms. We tackle the challenges of managing databases in a rapidly evolving market, with a focus on affordability and effectiveness."
+        description="Our finance and banking solutions help financial institutions accelerate digital transformation with secure, compliant, and customer-centric technology. We deliver innovative platforms for payment processing, risk management, and personalized banking experiences."
       />
 
       <Why items={whyChooseUsItems} />
       <Provide title="What We Provide ?" highlight="Provide" items={items} />
+      <Benefit title="Who Get Benefits ?" highlight="Benefits" />
       <Banner />
       <Contact />
     </section>

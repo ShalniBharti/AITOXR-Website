@@ -15,15 +15,12 @@ const Awards: React.FC = () => {
   return (
     <section className="w-full m-auto">
       <div className="w-full mx-auto">
-        {/* Section Title */}
         <h2 className="text-center text-white font-bold sm:text-2xl md:text-2xl lg:text-3xl mb-2">
           Our Awards and Recognitions
         </h2>
 
-        {/* Awards/Icons Row with Infinite Scrolling */}
         <div className="slider-wrapper mt-10 w-[98%] m-auto overflow-hidden">
           <div className="slider flex items-center gap-14">
-            {/* Map through images multiple times to ensure seamless scrolling */}
             {Array(15)
               .fill(awards)
               .flat()

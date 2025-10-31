@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { FiChevronRight, FiChevronDown, FiChevronUp } from "react-icons/fi"; // Icons for arrow toggling
+import { FiChevronRight, FiChevronDown, FiChevronUp } from "react-icons/fi";
 import Image from "next/image";
 
 const serviceItems = [
@@ -9,7 +9,7 @@ const serviceItems = [
   { id: 4, name: "AR/VR Applications Development" },
   { id: 5, name: "Mobile App Development" },
   { id: 6, name: "Web Application Development" },
-  { id: 7, name: "Blockchain Application Development" },
+  { id: 7, name: "SaaS Product Development" },
   { id: 8, name: "Digital Marketing Services" },
   { id: 9, name: "E-Commerce Application Development" },
   { id: 10, name: "Staff Augmentation at AItoXR" },
@@ -67,10 +67,10 @@ Using the latest web development technologies, AItoXR creates web applications t
     technologies: ["/python.svg", "/r.svg", "/cpp.svg", "/r.svg", "/cpp.svg"],
   },
   7: {
-    title: "Blockchain Application Development",
-    description: `Blockchain is reshaping industries by enhancing transparency, security, and efficiency in transactions. AItoXR provides blockchain development services to help businesses adopt this transformative technology. We ensure secure, scalable, and innovative blockchain implementations for creating decentralized applications (dApps), smart contracts, and blockchain-based supply chain solutions.
-With AItoXR, you can use blockchain to streamline processes, reduce costs, and improve trust in your operations.
-    `,
+    title: "SaaS Product Development",
+    description: `Software as a Service (SaaS) is transforming how businesses build, deliver, and scale digital solutions. AItoXR provides end-to-end SaaS product development services, helping startups and enterprises create reliable, scalable, and user-friendly cloud-based applications. 
+  We specialize in designing robust architectures, implementing secure multi-tenant systems, and integrating analytics and automation to deliver seamless user experiences.
+  With AItoXR, you can launch innovative SaaS products faster, reduce infrastructure costs, and focus on growing your business.`,
     technologies: ["/python.svg", "/r.svg", "/cpp.svg", "/r.svg", "/cpp.svg"],
   },
   8: {
@@ -125,11 +125,11 @@ const openRoute = (id: number) => {
               : id === 6
                 ? "/web-development"
                 : id === 7
-                  ? "/blockchain-development"
+                  ? "/saas-products"
                   : id === 8
                     ? "/digital-marketing"
                     : id === 9
-                      ? "/ecommerce-development"
+                      ? "/e-commerce-development"
                       : id === 10
                         ? "/staff-augmentation"
                         : id === 11
@@ -141,13 +141,12 @@ const openRoute = (id: number) => {
 };
 
 const ServiceCard = () => {
-  // Default to the first service for larger screens
   const [selectedService, setSelectedService] = useState<number | null>(
     serviceItems[0].id,
   );
 
   const handleSelectService = (id: number) => {
-    setSelectedService(selectedService === id ? null : id); // Toggle the selected service
+    setSelectedService(selectedService === id ? null : id);
   };
 
   return (
@@ -160,19 +159,16 @@ const ServiceCard = () => {
       <div className="lg:hidden">
         {serviceItems.map((service, index) => (
           <div key={service.id} className="">
-            {/* Service List Item */}
             <div
               className={`flex justify-between items-center px-4 py-3 cursor-pointer text-lg ${
                 selectedService === service.id
                   ? "bg-gradient-to-r from-gr-start to-gr-end text-white"
                   : "bg-gray-100 text-[#1E1E1E]"
-              } ${
-                index === 0 ? "rounded-t-lg" : "" // Add top rounded corners to the first item
-              } ${
+              } ${index === 0 ? "rounded-t-lg" : ""} ${
                 index === serviceItems.length - 1 &&
                 selectedService !== service.id
                   ? "rounded-b-lg"
-                  : "" // Add bottom rounded corners to the last item
+                  : ""
               }`}
               onClick={() => handleSelectService(service.id)}
             >
@@ -184,7 +180,6 @@ const ServiceCard = () => {
               )}
             </div>
 
-            {/* Expandable Content for the selected service */}
             {selectedService === service.id && (
               <div className="p-4 bg-gradient-to-r from-gr-start to-gr-end text-white rounded-b-lg">
                 <div className="flex justify-center flex-wrap gap-4 mb-4">
@@ -219,7 +214,6 @@ const ServiceCard = () => {
 
       {/* Original layout for larger screens (unchanged) */}
       <div className="hidden lg:flex justify-center">
-        {/* Left - List of Services */}
         <div
           className=" bg-[#f5f5f5] rounded-l-lg w-[45%] pr-0 overflow-y-auto overflow-x-hidden"
           style={{
@@ -269,7 +263,6 @@ const ServiceCard = () => {
                 {serviceContent[selectedService].title}
               </h3>
 
-              {/* Tech Icons */}
               <div className="flex justify-center flex-wrap gap-4 mb-6">
                 {serviceContent[selectedService].technologies.map(
                   (tech, index) => (
@@ -277,8 +270,8 @@ const ServiceCard = () => {
                       key={index}
                       className="flex justify-center items-center"
                       style={{
-                        width: "16%", // Default width for smaller screens
-                        maxWidth: "80px", // Max width to prevent the icons from being too large
+                        width: "16%",
+                        maxWidth: "80px",
                       }}
                     >
                       <Image
@@ -297,12 +290,10 @@ const ServiceCard = () => {
                 )}
               </div>
 
-              {/* Card Content */}
               <div className="text-white text-justify font-normal text-base leading-relaxed">
                 <p>{serviceContent[selectedService].description}</p>
               </div>
 
-              {/* Call to Action Button */}
               <div className="mt-6 text-center">
                 <button
                   className="border-white border-2 text-[1.125rem] text-white font-bold py-3 px-6 rounded-[0.625rem]"

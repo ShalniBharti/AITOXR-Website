@@ -69,7 +69,6 @@ const CaseStudiesPage = () => {
 
   return (
     <div className="min-h-screen">
-      {/* Hero Section */}
       <div className="relative h-[60vh] lg:h-[70vh] overflow-hidden -mt-[75px]">
         <Image
           src="/insights-hero.jpg"
@@ -87,7 +86,11 @@ const CaseStudiesPage = () => {
           </p>
         </div>
       </div>
-      <FaqSection faqItems={caseStudies} />
+      <FaqSection
+        faqItems={caseStudies}
+        showTitle={false}
+        customStyles={{ marginTop: "2rem" }}
+      />
     </div>
   );
 };

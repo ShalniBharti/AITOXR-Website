@@ -2,7 +2,6 @@ import React, { forwardRef, useState } from "react";
 import Image from "next/image";
 import TestimonialCard from "../components /TestimonialCard";
 
-// Array of testimonial data
 const testimonials = [
   {
     personName: "John Doe",
@@ -41,7 +40,6 @@ const testimonials = [
 const Testimonials = forwardRef<HTMLElement, object>((_, ref) => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
-  // Handle prev and next click
   const handlePrev = () => {
     setCurrentIndex((prevIndex) =>
       prevIndex === 0 ? testimonials.length - 1 : prevIndex - 1,
@@ -57,14 +55,13 @@ const Testimonials = forwardRef<HTMLElement, object>((_, ref) => {
   return (
     <section
       ref={ref}
-      className="p-16 bg-[#F3F3F3] flex flex-col justify-center items-center w-[100%]"
+      className="px-4 py-8 bg-[#F3F3F3] flex flex-col justify-center items-center w-[100%]"
     >
-      {/* Section Title */}
       <div className="flex items-center mb-12 gap-14">
         <button onClick={handlePrev} className="mr-4">
           <Image src="/prev-icon.svg" alt="Prev" width={40} height={40} />
         </button>
-        <h2 className="text-center text-5xl font-bold text-[#1E1E1E]">
+        <h2 className="text-center text-3xl font-bold text-[#1E1E1E]">
           Client <span className="text-[#E45D25]">Testimonials</span>
         </h2>
         <button onClick={handleNext} className="ml-4">
@@ -72,7 +69,6 @@ const Testimonials = forwardRef<HTMLElement, object>((_, ref) => {
         </button>
       </div>
 
-      {/* Testimonial Card */}
       <TestimonialCard
         personName={testimonials[currentIndex].personName}
         designation={testimonials[currentIndex].designation}
@@ -85,5 +81,4 @@ const Testimonials = forwardRef<HTMLElement, object>((_, ref) => {
 });
 
 Testimonials.displayName = "Testimonials";
-
 export default Testimonials;

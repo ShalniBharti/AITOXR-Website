@@ -1,5 +1,6 @@
 import Banner from "../products/Banner";
 import Contact from "../sections/Contact";
+import Benefit from "./Benefits";
 import Provide from "./Provide";
 import Title from "./Title";
 import Why from "./Why";
@@ -14,34 +15,34 @@ const whyChooseUsItems = [
 
 const items = [
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Video Streaming Platforms",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Build scalable OTT platforms with adaptive bitrate streaming, content recommendation engines, multi-device support, and subscription management for seamless viewing experiences.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Content Management Systems",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Manage digital assets efficiently with metadata tagging, version control, workflow automation, rights management, and multi-format transcoding for content libraries.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Live Broadcasting Solutions",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Enable live streaming with low-latency delivery, multi-camera switching, real-time chat integration, DVR capabilities, and analytics for audience engagement.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Digital Rights Management",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Protect premium content with robust DRM systems, watermarking, geo-blocking, token-based authentication, and piracy detection for secure distribution.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Audience Analytics Platform",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Gain insights into viewer behavior with watch-time analytics, engagement metrics, content performance, demographic data, and personalized recommendation algorithms.",
   },
   {
-    contentTitle: "Utilization Revenue Management",
+    contentTitle: "Social Media Integration",
     description:
-      "Utilization review guides in growing the revenue and mitigating the leakages; thereby reducing the TAT of claim processing.",
+      "Amplify content reach with automated social sharing, influencer collaboration tools, user-generated content curation, and cross-platform publishing capabilities.",
   },
 ];
 
@@ -52,11 +53,11 @@ const Media = () => {
         imageSrc="/media.jpg"
         imageAlt="Media & Entertainment Team"
         title="Media & Entertainment"
-        description="Our healthcare solutions serve organizations worldwide, empowering them to become data-driven, streamline workflows, automate billing, maintain data hygiene, and create omnichannel platforms. We tackle the challenges of managing databases in a rapidly evolving market, with a focus on affordability and effectiveness."
+        description="Our media and entertainment solutions help content creators, broadcasters, and streaming platforms captivate audiences with innovative technology that delivers immersive experiences, optimizes content distribution, and monetizes digital assets effectively in the evolving media landscape."
       />
-
       <Why items={whyChooseUsItems} />
       <Provide title="What We Provide ?" highlight="Provide" items={items} />
+      <Benefit title="Who Get Benefits ?" highlight="Benefits" />
       <Banner />
       <Contact />
     </section>

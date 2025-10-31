@@ -90,10 +90,9 @@ const Contact = forwardRef<HTMLElement>((_, ref) => {
 
           {/* Right Section Placeholder */}
           <div className="flex-1">
-            {/* Placeholder for right side content */}
             <div className="w-full h-full flex-col justify-between items-center space-y-4">
               <ContactCard
-                image="/india.svg" // Use a valid path from your public folder
+                image="/india.svg"
                 hoverImage="/india_white.svg"
                 heading={Office1}
                 hoverEffect
@@ -105,7 +104,7 @@ const Contact = forwardRef<HTMLElement>((_, ref) => {
               />
 
               <ContactCard
-                image="/canada.svg" // Use a valid path from your public folder
+                image="/canada.svg"
                 hoverImage="/canada_white.svg"
                 heading={Office2}
                 hoverEffect
@@ -116,7 +115,7 @@ const Contact = forwardRef<HTMLElement>((_, ref) => {
                 }}
               />
               <ContactCard
-                image="/us.svg" // Use a valid path from your public folder
+                image="/us.svg"
                 hoverImage="/usa_white.svg"
                 heading={Office3}
                 hoverEffect

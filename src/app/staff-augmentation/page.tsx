@@ -1,4 +1,4 @@
-"use client"; // You can remove this if the page doesn't require client-side rendering
+"use client";
 
 import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
@@ -6,7 +6,6 @@ import HeroSection from "../components /HeroSection";
 import AboutSection from "../components /AboutSection";
 import Industry from "../sections/Industry";
 import FaqSection from "../sections/FaqSection";
-// import Testimonials from '../sections/Testimonials';
 import Awards from "../sections/Awards";
 import Contact from "../sections/Contact";
 import BlogPost from "../sections/BlogPost";
@@ -22,14 +21,13 @@ const StaffAugmentation: React.FC = () => {
   const WhatWeProvideSectionRef = useRef<HTMLElement>(null);
   const whyAugmentSectionRef = useRef<HTMLElement>(null);
   const ExpertWorkSectionRef = useRef<HTMLElement>(null);
-  // const TestimonialsSectionRef = useRef<HTMLElement>(null);
   const IndustrySectionRef = useRef<HTMLElement>(null);
   const ContactSectionRef = useRef<HTMLElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
 
   const heroSectionProps = {
-    backgroundImage: "/staff-hero.jpg", // Provide the path to the background image
-    paragraphText1: "Create. Collaborate. Develop.", // Primary text
+    backgroundImage: "/staff-hero.jpg",
+    paragraphText1: "Create. Collaborate. Develop.",
     heroSectionTextLine1: "Accelerate Your Roadmap",
     heroSectionTextLine2: "With Our Vetted",
     heroSectionTextLine3: "Nearshore Tech Talent.",
@@ -40,7 +38,6 @@ const StaffAugmentation: React.FC = () => {
     onButtonClick: () => alert("Button clicked!"),
   };
 
-  // About section data
   const aboutItems = [
     {
       id: 1,
@@ -92,39 +89,39 @@ For businesses looking to remain agile and competitive, staff augmentation offer
   const visibleProjects = [
     {
       bgImage: "/web.jpg",
-      topic: "AI/ML Engineer",
+      topic: "AI & ML ",
       description:
-        "Staff augmentation is the process of adding talent to your existing team through a third party.",
+        "Build intelligent solutions with engineers skilled in data-driven models, automation, and to help you make smarter business decisions.",
     },
     {
       bgImage: "/web.jpg",
       topic: "Data Science",
       description:
-        "Staff augmentation is the process of adding talent to your existing team through a third party.",
+        "Transform raw data into actionable insights through advanced analytics, visualization, and real-time decision-making models.",
     },
     {
       bgImage: "/web.jpg",
-      topic: "Web Development",
+      topic: "Front-End Development",
       description:
-        "Staff augmentation is the process of adding talent to your existing team through a third party.",
+        "Craft stunning, responsive, and user-friendly interfaces using React, Next.js, and modern web technologies for seamless digital experiences.",
     },
     {
       bgImage: "/web.jpg",
-      topic: "AI/ML Engineer",
+      topic: "Back-End Development",
       description:
-        "Staff augmentation is the process of adding talent to your existing team through a third party.",
+        "Develop secure, scalable, and high-performance server architectures using Node.js, Express, and cloud-native frameworks.",
     },
     {
       bgImage: "/web.jpg",
-      topic: "Data Science",
+      topic: "Mobile App Development",
       description:
-        "Staff augmentation is the process of adding talent to your existing team through a third party.",
+        "Deliver cross-platform mobile applications with React Native or Flutter that offer smooth performance and engaging user interfaces.",
     },
     {
       bgImage: "/web.jpg",
-      topic: "Web Development",
+      topic: "Cloud Development",
       description:
-        "Staff augmentation is the process of adding talent to your existing team through a third party.",
+        "Optimize your infrastructure with AWS and DevOps professionals who automate pipelines, ensure reliability, and scale effortlessly.",
     },
   ];
 
@@ -159,12 +156,11 @@ For businesses looking to remain agile and competitive, staff augmentation offer
   const highlightedTitlePart = "Provide";
   const description = `Staff augmentation is the process of adding talent to your existing team through a third party. This could be anything from 10 engineers joining 10 different teams, to a single developer with niche expertise.`;
 
-  // Ensure the first card is rendered initially and auto-slide every 4 seconds
   useEffect(() => {
     const interval = setInterval(() => {
       setActiveIndex((prevIndex) => (prevIndex + 1) % visibleProjects.length);
     }, 4000);
-    return () => clearInterval(interval); // Cleanup on component unmount
+    return () => clearInterval(interval);
   }, [visibleProjects.length]);
 
   return (
@@ -304,22 +300,16 @@ For businesses looking to remain agile and competitive, staff augmentation offer
 
       <ExpertWork ref={ExpertWorkSectionRef} />
 
-      {/* Industries we serve */}
       <Industry ref={IndustrySectionRef} />
 
-      {/* Client Testimonials */}
       <Testimonials />
 
-      {/* FAQs */}
       <FaqSection faqItems={faqItems} />
 
-      {/* Awards and recognition */}
       <Awards />
 
-      {/* Contant Us */}
       <Contact ref={ContactSectionRef} />
 
-      {/* Blog Post */}
       <BlogPost />
     </>
   );

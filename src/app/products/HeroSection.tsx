@@ -2,7 +2,6 @@
 
 import React from "react";
 import Image from "next/image";
-// import { useRouter } from 'next/navigation';
 import Button from "../components /Button";
 
 type HeroSectionProps = {
@@ -25,14 +24,8 @@ const HeroSection: React.FC<HeroSectionProps> = ({
   buttonLabel,
   onButtonClick,
 }) => {
-  // const router = useRouter();
-  // const handleClick = (route: string) => {
-  //   router.push(route); // Navigate programmatically to the route
-  // };
-
   return (
     <section className="relative w-full lg:h-screen -mt-[75px] overflow-hidden ">
-      {/* Background Image with Overlay */}
       <div className="relative w-full h-[280px] lg:h-full overflow-hidden">
         <div className="absolute inset-0 lg:top-0 top-[6%] w-full lg:clip-none clip-ellipse">
           <Image
@@ -43,7 +36,6 @@ const HeroSection: React.FC<HeroSectionProps> = ({
             priority
             sizes="100vw"
           />
-          {/* <div className="absolute inset-0 lg:gradient-l-r gradient-t-b clip-ellipse"></div> */}
           <div className="absolute inset-0 bg-gradient-to-b from-black to-transparent backdrop-blur-[3px]"></div>
         </div>
       </div>
@@ -53,9 +45,6 @@ const HeroSection: React.FC<HeroSectionProps> = ({
           <div>
             {heroSectionTextLine1} {heroSectionTextLine3}
           </div>
-          {/* <div className="bg-clip-text text-transparent bg-gradient-to-r from-[#E45D25] to-[#F7931E]">
-            {heroSectionTextLine3}
-          </div> */}
         </div>
       </h1>
 
